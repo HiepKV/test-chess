@@ -1,0 +1,3782 @@
+[
+ {
+  "id": "L0lTqE",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Mã Vua. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2qk1nr/ppp2ppp/2np4/1Bb5/3BP3/1P3Q2/P1P2PPP/RN2K2R b KQkq - 0 8",
+  "image": "",
+  "options": [
+   "Tb6",
+   "Txd4",
+   "Tb4+",
+   "Hg5"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Txd4 2.Txc6+ bxc6. Ăn quân không được bảo vệ đầy đủ. Đen giành ưu thế quyết định.",
+  "arrow": "c5d4",
+  "source": "https://lichess.org/training/0lTqE"
+ },
+ {
+  "id": "L0hWzV",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Sicilia. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1b1k2r/1p1n2pp/pq2pnp1/2b5/2B4Q/8/PPP2PPP/RNB1R1K1 w kq - 0 12",
+  "image": "",
+  "options": [
+   "b4",
+   "Xd1",
+   "Xxe6+",
+   "Txe6"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Xxe6+ Hxe6 2.Txe6. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e1e6",
+  "source": "https://lichess.org/training/0hWzV"
+ },
+ {
+  "id": "L10D1f",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Zukertort. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1b1k2r/ppqp1pp1/4pn1p/2b5/2Q5/2N3P1/PPP1PPBP/R1B2RK1 b kq - 5 13",
+  "image": "",
+  "options": [
+   "Hxg3",
+   "Te7",
+   "d5",
+   "Txf2+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Txf2+ 2.Xxf2 Hxc4. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Đen giành ưu thế rõ rệt.",
+  "arrow": "c5f2",
+  "source": "https://lichess.org/training/10D1f"
+ },
+ {
+  "id": "L0NOHS",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Benoni. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2q1rk1/pp1b2bp/6p1/3p4/2pPp3/4P2n/PP2BPPP/RNBQ1R1K b - - 4 18",
+  "image": "",
+  "options": [
+   "Mf4",
+   "Mxf2+",
+   "Txd4",
+   "Hh4"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Mxf2+ 2.Xxf2 Xxf2. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Đen giành ưu thế quyết định.",
+  "arrow": "h3f2",
+  "source": "https://lichess.org/training/0NOHS"
+ },
+ {
+  "id": "L0IRri",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Scandinavia. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "2kr1b1r/ppp2ppp/8/3P3q/3np1b1/2P5/PP2BPPP/R1BQ1RK1 w - - 0 12",
+  "image": "",
+  "options": [
+   "Ta6",
+   "cxd4",
+   "Txg4+",
+   "Hxd4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Txg4+ Hxg4 2.Hxg4+. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế quyết định.",
+  "arrow": "e2g4",
+  "source": "https://lichess.org/training/0IRri"
+ },
+ {
+  "id": "L1FXML",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Ấn Độ. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "rnbqk2r/ppp2ppp/3p1n2/3Pp3/1bP5/8/PP1NPPPP/R1BQKBNR w KQkq - 0 5",
+  "image": "",
+  "options": [
+   "Ha4+",
+   "Hc2",
+   "a3",
+   "Mf3"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Ha4+ c6 2.Hxb4. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1a4",
+  "source": "https://lichess.org/training/1FXML"
+ },
+ {
+  "id": "L1iZW1",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Pirc. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bk1bnr/ppNn2pp/2pp4/6q1/2B1pp2/8/PPPP2PP/R1BQ1RK1 w - - 2 10",
+  "image": "",
+  "options": [
+   "Mb5",
+   "Me6+",
+   "Txg8",
+   "Mxa8"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Me6+ Ve8 2.Mxg5. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "c7e6",
+  "source": "https://lichess.org/training/1iZW1"
+ },
+ {
+  "id": "OP-so-cap-1",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+  "image": "",
+  "options": [
+   "Gambit Hậu",
+   "Phòng thủ Pháp",
+   "Phòng thủ Scandinavia",
+   "Khai cuộc Ý"
+  ],
+  "answer": 3,
+  "explanation": "1.e4 e5 2.Mf3 Mc6 3.Tc4 là Khai cuộc Ý. Tượng c4 nhắm vào ô f7, điểm yếu nhất của Đen.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-2",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+  "image": "",
+  "options": [
+   "Khai cuộc Ý",
+   "Phòng thủ Scandinavia",
+   "Khai cuộc Tây Ban Nha (Ruy Lopez)",
+   "Phòng thủ Sicilia"
+  ],
+  "answer": 2,
+  "explanation": "1.e4 e5 2.Mf3 Mc6 3.Tb5 là Khai cuộc Tây Ban Nha (Ruy Lopez). Tượng b5 gây áp lực lên Mã c6 đang bảo vệ Tốt e5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-3",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Phòng thủ Pháp",
+   "Phòng thủ Sicilia",
+   "Gambit Hậu",
+   "Khai cuộc Tây Ban Nha (Ruy Lopez)"
+  ],
+  "answer": 1,
+  "explanation": "1.e4 c5 là Phòng thủ Sicilia. Đen dùng Tốt c kiểm soát d4 và tạo thế trận không đối xứng.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-4",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Phòng thủ Sicilia",
+   "Gambit Hậu",
+   "Phòng thủ Pháp",
+   "Khai cuộc Tây Ban Nha (Ruy Lopez)"
+  ],
+  "answer": 2,
+  "explanation": "1.e4 e6 là Phòng thủ Pháp. Đen chuẩn bị ...d5 để phản công trung tâm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-5",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Khai cuộc Ý",
+   "Phòng thủ Scandinavia",
+   "Khai cuộc Tây Ban Nha (Ruy Lopez)",
+   "Phòng thủ Caro-Kann"
+  ],
+  "answer": 3,
+  "explanation": "1.e4 c6 là Phòng thủ Caro-Kann. Đen chuẩn bị ...d5 có Tốt c6 hỗ trợ.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-6",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Khai cuộc Ý",
+   "Gambit Hậu",
+   "Phòng thủ Caro-Kann",
+   "Phòng thủ Scandinavia"
+  ],
+  "answer": 1,
+  "explanation": "1.d4 d5 2.c4 là Gambit Hậu. Trắng mời Tốt c4 để giành trung tâm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-so-cap-7",
+  "level": "so-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Khai cuộc Ý",
+   "Phòng thủ Sicilia",
+   "Phòng thủ Pháp",
+   "Phòng thủ Scandinavia"
+  ],
+  "answer": 3,
+  "explanation": "1.e4 d5 là Phòng thủ Scandinavia. Đen thách thức Tốt e4 ngay từ nước đầu.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "L1u33e",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "1rb2rk1/2p2ppp/2n5/4p2P/p7/P1QPPB2/qPP3P1/2K2RNR b - - 3 18",
+  "image": "",
+  "options": [
+   "Ha1+",
+   "e4",
+   "Hxa3",
+   "He6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Ha1+ 2.Vd2 Hxf1. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Đen giành ưu thế quyết định.",
+  "arrow": "a2a1",
+  "source": "https://lichess.org/training/1u33e"
+ },
+ {
+  "id": "L2LUJE",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r5k1/2p2ppp/bp2pq2/8/3r4/3B4/PP1Q1PPP/R2R2K1 w - - 2 17",
+  "image": "",
+  "options": [
+   "Txa6",
+   "Txh7+",
+   "He3",
+   "Tc2"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Txh7+ Vxh7 2.Hxd4 Hxd4 3.Xxd4. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d3h7",
+  "source": "https://lichess.org/training/2LUJE"
+ },
+ {
+  "id": "L0eWET",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "4r1k1/pp6/2p2Pr1/6Q1/3p4/P2q2NP/1P3R2/5R1K b - - 0 33",
+  "image": "",
+  "options": [
+   "Vf7",
+   "Xg7",
+   "Hxg3",
+   "Xxg5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Xxg5 2.f7+ Vf8 3.fxe8=H+ Vxe8. Ăn quân không được bảo vệ đầy đủ. Đen giành ưu thế rõ rệt.",
+  "arrow": "g6g5",
+  "source": "https://lichess.org/training/0eWET"
+ },
+ {
+  "id": "L0XncK",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "b1rr2k1/p4R2/1p4p1/8/3q2p1/P1N5/1P3Q1P/5RK1 w - - 0 31",
+  "image": "",
+  "options": [
+   "Xxa7",
+   "Xf8+",
+   "Hxd4",
+   "Xb7"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Xf8+ Xxf8 2.Hxd4. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Trắng giành ưu thế quyết định.",
+  "arrow": "f7f8",
+  "source": "https://lichess.org/training/0XncK"
+ },
+ {
+  "id": "L0zho9",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "2krr3/pppbnp2/3p3p/3Pq1p1/4Pp2/PBP5/1BP3PP/1R2QR1K w - - 5 17",
+  "image": "",
+  "options": [
+   "c4",
+   "Tc4",
+   "Xxf4",
+   "Ta4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.c4 Hxb2 2.Xxb2. Bắt quân hết đường chạy. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Trắng giành ưu thế rõ rệt.",
+  "arrow": "c3c4",
+  "source": "https://lichess.org/training/0zho9"
+ },
+ {
+  "id": "L0zFZ5",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/3kq3/p2pNnnp/1p1B4/P7/2Q2N2/2P3PP/6K1 b - - 0 34",
+  "image": "",
+  "options": [
+   "Mxd5",
+   "Hxe6",
+   "Mg4",
+   "Ve8"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Mxd5 2.Hd4 Hxe6. Loại bỏ quân phòng thủ. Đen giành ưu thế rõ rệt.",
+  "arrow": "f6d5",
+  "source": "https://lichess.org/training/0zFZ5"
+ },
+ {
+  "id": "L1uvTh",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "5k2/p5b1/1p5r/2P4p/1P2B1pP/2N1PbB1/P4P2/4K1R1 b - - 0 30",
+  "image": "",
+  "options": [
+   "bxc5",
+   "Td4",
+   "Txc3+",
+   "Txe4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Txc3+ 2.Vf1 Txe4. Nước đi trung gian chen vào trước khi ăn lại quân. Ăn quân không được bảo vệ đầy đủ. Đen giành ưu thế quyết định.",
+  "arrow": "g7c3",
+  "source": "https://lichess.org/training/1uvTh"
+ },
+ {
+  "id": "L1R21N",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/1pq3pp/p7/3P1p2/P2ppb2/6P1/BP3P1P/R4QK1 w - - 0 21",
+  "image": "",
+  "options": [
+   "d6+",
+   "Hc4",
+   "gxf4",
+   "Hxa6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.d6+ Vh8 2.dxc7. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Cắt đường: chặn liên lạc giữa các quân đối phương. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d5d6",
+  "source": "https://lichess.org/training/1R21N"
+ },
+ {
+  "id": "L1r00F",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3rk2r/3b1ppp/4p3/1B1pP3/3q4/8/2P1QPPP/1R3RK1 w k - 1 19",
+  "image": "",
+  "options": [
+   "Txd7+",
+   "c3",
+   "Tc4",
+   "Xfd1"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Txd7+ Xxd7 2.Xb8+. Dọn đường cho quân khác hoạt động. Trắng giành ưu thế quyết định.",
+  "arrow": "b5d7",
+  "source": "https://lichess.org/training/1r00F"
+ },
+ {
+  "id": "L1vDmt",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1b1k2r/ppp2pR1/2np3p/4p2q/2B1P3/2NPBN1n/PPP2P2/R2Q3K b kq - 0 14",
+  "image": "",
+  "options": [
+   "Mxf2+",
+   "d5",
+   "Mg5+",
+   "Mg1+"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Mxf2+ 2.Vg2 Mxd1. Chiếu đôi: Vua bắt buộc phải di chuyển. Đen giành ưu thế quyết định.",
+  "arrow": "h3f2",
+  "source": "https://lichess.org/training/1vDmt"
+ },
+ {
+  "id": "L1Vq0y",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3r1r2/1p1k1p2/p1p1p1p1/P1P1P1Q1/1P2R2R/2n4P/5PPK/3q4 w - - 11 42",
+  "image": "",
+  "options": [
+   "b5",
+   "Xe2",
+   "Xd4+",
+   "Hxg6"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Xd4+ Hxd4 2.Xxd4+. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e4d4",
+  "source": "https://lichess.org/training/1Vq0y"
+ },
+ {
+  "id": "L0yR4u",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/pp3ppp/2pp1n2/4p3/1Pq1P3/P4N1P/2P1QPP1/R1B1K2R b KQ - 1 14",
+  "image": "",
+  "options": [
+   "Hxe2+",
+   "Mxe4",
+   "Hb5",
+   "Hc3+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Hc3+ 2.Md2 Hxa1. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đen giành ưu thế rõ rệt.",
+  "arrow": "c4c3",
+  "source": "https://lichess.org/training/0yR4u"
+ },
+ {
+  "id": "L0EZmh",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "3r1b1r/6p1/1k1q4/3p3p/4P1n1/3P1Q1P/1P3PP1/RNR3K1 b - - 0 20",
+  "image": "",
+  "options": [
+   "Hd7",
+   "dxe4",
+   "Mxf2",
+   "Hh2+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Hh2+ 2.Vf1 Hh1+ 3.Ve2 Hxc1. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Đen giành ưu thế quyết định.",
+  "arrow": "d6h2",
+  "source": "https://lichess.org/training/0EZmh"
+ },
+ {
+  "id": "L1ibPb",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2qk2r/pp1nbppp/2p1pn2/6B1/3PN3/P4B1P/1PPQ1PP1/R3K2R b KQkq - 2 12",
+  "image": "",
+  "options": [
+   "Mg8",
+   "Mxe4",
+   "Txa3",
+   "O-O"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Mxe4 2.Txe4 Txg5. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Đen giành ưu thế quyết định.",
+  "arrow": "f6e4",
+  "source": "https://lichess.org/training/1ibPb"
+ },
+ {
+  "id": "L10F3m",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r5k1/1Q3pb1/4p1q1/1p1pPp2/1ppP4/2P1PN2/P4KP1/4R2R b - - 0 34",
+  "image": "",
+  "options": [
+   "Xf8",
+   "Xd8",
+   "Xxa2+",
+   "Txe5"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Xxa2+ 2.Xe2 Xxe2+ 3.Vxe2 Hxg2+. Thu hút: dụ quân đối phương vào ô bất lợi. Đen giành ưu thế quyết định.",
+  "arrow": "a8a2",
+  "source": "https://lichess.org/training/10F3m"
+ },
+ {
+  "id": "L26aBm",
+  "level": "so-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/1p3ppp/p1qbp3/3p1b2/Q2P1B2/2P1PN2/P4PPP/R4RK1 w - - 0 15",
+  "image": "",
+  "options": [
+   "Hb4",
+   "Hb3",
+   "Hxc6",
+   "Txd6"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Hxc6 bxc6 2.Txd6. Loại bỏ quân phòng thủ. Trắng giành ưu thế rõ rệt.",
+  "arrow": "a4c6",
+  "source": "https://lichess.org/training/26aBm"
+ },
+ {
+  "id": "L1otXc",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào chiếu hết ngay?",
+  "fen": "2kr3r/pppq4/2n2p2/2b1p1pp/2B3bP/PQ1P1NB1/5PP1/1R3RK1 w - - 1 18",
+  "image": "",
+  "options": [
+   "Mxe5",
+   "Hxb7",
+   "Ha2",
+   "Mxg5"
+  ],
+  "answer": 1,
+  "explanation": "1.Hxb7#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "b3b7",
+  "source": "https://lichess.org/training/1otXc"
+ },
+ {
+  "id": "L2De0D",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "2R5/6p1/p2k4/3p4/8/P4B2/r5r1/2K2R2 b - - 27 54",
+  "image": "",
+  "options": [
+   "Xg3",
+   "Xa1",
+   "Xxa3",
+   "Xae2"
+  ],
+  "answer": 1,
+  "explanation": "1...Xa1#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "a2a1",
+  "source": "https://lichess.org/training/2De0D"
+ },
+ {
+  "id": "L0cRW8",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "rn2kb1r/pp3ppp/8/2pp4/3PnP2/2PK1B1P/PP3qP1/RNBQ3R b kq - 0 11",
+  "image": "",
+  "options": [
+   "cxd4",
+   "c4",
+   "Hxd4",
+   "Mc6"
+  ],
+  "answer": 1,
+  "explanation": "1...c4#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "c5c4",
+  "source": "https://lichess.org/training/0cRW8"
+ },
+ {
+  "id": "L0Niss",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "7k/p5pp/3PB3/2p1p1P1/2P4P/P2Pb3/1q6/3R1K1Q b - - 0 41",
+  "image": "",
+  "options": [
+   "Hb8",
+   "Hc3",
+   "Hf2",
+   "He2"
+  ],
+  "answer": 2,
+  "explanation": "1...Hf2#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "b2f2",
+  "source": "https://lichess.org/training/0Niss"
+ },
+ {
+  "id": "L1SbYH",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào chiếu hết ngay?",
+  "fen": "7k/pp5B/6Q1/3p4/4n2P/2P3PK/PP1q4/5r2 w - - 0 33",
+  "image": "",
+  "options": [
+   "He8",
+   "Hf6",
+   "Hg8",
+   "Hd6"
+  ],
+  "answer": 2,
+  "explanation": "1.Hg8#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "g6g8",
+  "source": "https://lichess.org/training/1SbYH"
+ },
+ {
+  "id": "L1uUcs",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào chiếu hết ngay?",
+  "fen": "1rq2rk1/n1p1bppp/8/pp1p4/1P2P1Q1/P1B4P/5PP1/1B1R1RK1 w - - 0 21",
+  "image": "",
+  "options": [
+   "Hd7",
+   "Hg3",
+   "exd5",
+   "Hxg7"
+  ],
+  "answer": 3,
+  "explanation": "1.Hxg7#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "g4g7",
+  "source": "https://lichess.org/training/1uUcs"
+ },
+ {
+  "id": "L2LGJH",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "5Bk1/pp1Q2pp/4p3/8/2n1p3/7n/PPP3PP/6RK b - - 0 22",
+  "image": "",
+  "options": [
+   "Mxg1",
+   "Mg5",
+   "Vxf8",
+   "Mf2"
+  ],
+  "answer": 3,
+  "explanation": "1...Mf2#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "h3f2",
+  "source": "https://lichess.org/training/2LGJH"
+ },
+ {
+  "id": "L00QBx",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "rn1qk2r/pb3ppp/5n2/2b5/8/2N1p1P1/PP1PPPNP/R1BQKB1R b KQkq - 1 9",
+  "image": "",
+  "options": [
+   "exf2",
+   "He7",
+   "exd2",
+   "Hxd2"
+  ],
+  "answer": 0,
+  "explanation": "1...exf2#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "e3f2",
+  "source": "https://lichess.org/training/00QBx"
+ },
+ {
+  "id": "L06gjC",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "rnb4k/pp3prp/2p2Q1p/b2pPN2/3P4/2PB3q/PP1N1PP1/R4RK1 b - - 3 20",
+  "image": "",
+  "options": [
+   "Hh1",
+   "Txf5",
+   "Hxf5",
+   "Hxg2"
+  ],
+  "answer": 3,
+  "explanation": "1...Hxg2#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "h3g2",
+  "source": "https://lichess.org/training/06gjC"
+ },
+ {
+  "id": "L02zzS",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "5rk1/pp3p2/3p2p1/2pP4/2P1PN1p/4RP1q/PP3QrP/4R2K b - - 0 29",
+  "image": "",
+  "options": [
+   "Hxh2",
+   "Xxf2",
+   "Hd7",
+   "Hxf3"
+  ],
+  "answer": 0,
+  "explanation": "1...Hxh2#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "h3h2",
+  "source": "https://lichess.org/training/02zzS"
+ },
+ {
+  "id": "L1ZIou",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào chiếu hết ngay?",
+  "fen": "r1b3rk/pp1n2pp/2n4N/2q5/5p2/2P5/PP2B1PP/R1B2R1K w - - 0 20",
+  "image": "",
+  "options": [
+   "b4",
+   "Mf7",
+   "Txf4",
+   "Mf5"
+  ],
+  "answer": 1,
+  "explanation": "1.Mf7#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "h6f7",
+  "source": "https://lichess.org/training/1ZIou"
+ },
+ {
+  "id": "L2JTsw",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào chiếu hết ngay?",
+  "fen": "r2q1rk1/1ppb1pbp/pn4pQ/7R/8/2NB4/PP3PPP/R1B3K1 w - - 3 19",
+  "image": "",
+  "options": [
+   "Txg6",
+   "Hf4",
+   "Hxh7",
+   "Hxg7"
+  ],
+  "answer": 2,
+  "explanation": "1.Hxh7#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "h6h7",
+  "source": "https://lichess.org/training/2JTsw"
+ },
+ {
+  "id": "L1dQZY",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "8/3B4/2P1p1k1/R2p2p1/3PbpK1/2r2N1P/5PP1/8 b - - 1 37",
+  "image": "",
+  "options": [
+   "Tc2",
+   "Txf3",
+   "Tf5",
+   "Xxf3"
+  ],
+  "answer": 2,
+  "explanation": "1...Tf5#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "e4f5",
+  "source": "https://lichess.org/training/1dQZY"
+ },
+ {
+  "id": "L0MCha",
+  "level": "so-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào chiếu hết ngay?",
+  "fen": "r1b2rk1/pp1n1pbp/2n1p1p1/2p1P3/5PPq/P2PN2P/1PPBK3/R2Q1BNR b - - 3 15",
+  "image": "",
+  "options": [
+   "Mcxe5",
+   "Mdxe5",
+   "Me7",
+   "Md4"
+  ],
+  "answer": 3,
+  "explanation": "1...Md4#. Vua đối phương bị chiếu, không còn ô thoát, không chặn hay ăn được quân chiếu.",
+  "arrow": "c6d4",
+  "source": "https://lichess.org/training/0MCha"
+ },
+ {
+  "id": "L0RXCQ",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/2p2k2/5P2/p3P3/6K1/7P/8/8 b - - 1 41",
+  "image": "",
+  "options": [
+   "Ve8",
+   "a4",
+   "Vg6",
+   "Vf8"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...a4 2.Vf5 a3. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đây là tàn cuộc Tốt. Đen giành ưu thế quyết định.",
+  "arrow": "a5a4",
+  "source": "https://lichess.org/training/0RXCQ"
+ },
+ {
+  "id": "L1o6O5",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/3r3p/p1pk2pK/P4p2/1PR4P/6P1/8 w - - 6 61",
+  "image": "",
+  "options": [
+   "Xc1",
+   "Xc2",
+   "Xd3+",
+   "Xxc5+"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Xd3+ Vc6 2.Xxd6+ Vxd6 3.Vxh6 Ve5 4.Vxg5. Đây là tàn cuộc Xe. Trắng giành ưu thế quyết định.",
+  "arrow": "c3d3",
+  "source": "https://lichess.org/training/1o6O5"
+ },
+ {
+  "id": "L00Af3",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/2B2p1p/P4Pp1/3p2P1/1b1Pb1kP/8/4K3 w - - 1 51",
+  "image": "",
+  "options": [
+   "a6",
+   "Te4",
+   "Vf1",
+   "h4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.a6 Tc4 2.a7. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "a5a6",
+  "source": "https://lichess.org/training/00Af3"
+ },
+ {
+  "id": "L0A61g",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/4n3/1k3Np1/3p2P1/3K4/8/8 w - - 0 57",
+  "image": "",
+  "options": [
+   "Mg3",
+   "Mh6",
+   "Md6+",
+   "Mxd4+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Mxd4+ Vb6 2.Mxe6. Đây là tàn cuộc Mã. Trắng giành ưu thế quyết định.",
+  "arrow": "f5d4",
+  "source": "https://lichess.org/training/0A61g"
+ },
+ {
+  "id": "L1142Y",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/3k4/5ppp/2PK4/7P/6P1/8 w - - 0 46",
+  "image": "",
+  "options": [
+   "Vd3",
+   "c5+",
+   "g3",
+   "g4"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.c5+ Ve6 2.c6. Đây là tàn cuộc Tốt. Trắng giành ưu thế quyết định.",
+  "arrow": "c4c5",
+  "source": "https://lichess.org/training/1142Y"
+ },
+ {
+  "id": "L2Atlx",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/p7/1p6/2p2kp1/2P1r3/5K2/PP4R1/8 w - - 6 34",
+  "image": "",
+  "options": [
+   "Xxg5+",
+   "b3",
+   "Xh2",
+   "Xc2"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Xxg5+ Vxg5 2.Vxe4 Vf6 3.Vd5. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Đây là tàn cuộc Xe. Trắng giành ưu thế quyết định.",
+  "arrow": "g2g5",
+  "source": "https://lichess.org/training/2Atlx"
+ },
+ {
+  "id": "L1KTEi",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/1p3p2/1p4p1/3k4/6PP/3K4/1B6/4b3 w - - 1 35",
+  "image": "",
+  "options": [
+   "Td4",
+   "Ta1",
+   "Tf6",
+   "h5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.h5 gxh5 2.gxh5 Tg3 3.h6. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "h4h5",
+  "source": "https://lichess.org/training/1KTEi"
+ },
+ {
+  "id": "L1UnLP",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/1p2kppp/8/3pp3/8/2N1K3/PP4PP/8 b - - 1 33",
+  "image": "",
+  "options": [
+   "d4+",
+   "Vd6",
+   "h5",
+   "Ve6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...d4+ 2.Ve4 dxc3. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Đây là tàn cuộc Mã. Đen giành ưu thế rõ rệt.",
+  "arrow": "d5d4",
+  "source": "https://lichess.org/training/1UnLP"
+ },
+ {
+  "id": "L29NJ7",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "5k2/5p2/1q2P1p1/7p/p6P/2Q3P1/5PK1/8 w - - 1 48",
+  "image": "",
+  "options": [
+   "Hb4+",
+   "Hd4",
+   "exf7",
+   "Hc8+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hc8+ Ve7 2.Hd7+. Đây là tàn cuộc Hậu. Trắng giành ưu thế quyết định.",
+  "arrow": "c3c8",
+  "source": "https://lichess.org/training/29NJ7"
+ },
+ {
+  "id": "L1iu9g",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/3p2k1/pp1Pp1p1/P3K1p1/1PP4P/8/8 w - - 0 46",
+  "image": "",
+  "options": [
+   "axb5",
+   "hxg4",
+   "h4",
+   "Ve3"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.hxg4 bxa4 2.bxa4 Vf6 3.c4 Vg6 4.c5. Zugzwang: đối phương buộc phải đi một nước làm xấu thế cờ của mình. Đây là tàn cuộc Tốt. Trắng giành ưu thế quyết định.",
+  "arrow": "h3g4",
+  "source": "https://lichess.org/training/1iu9g"
+ },
+ {
+  "id": "L0WbvP",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3B4/8/p1p2pk1/Pb2p1pp/1P2P1P1/4KP2/7P/8 w - - 0 43",
+  "image": "",
+  "options": [
+   "Txf6",
+   "h4",
+   "Tb6",
+   "gxh5+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.gxh5+ Vxh5 2.Txf6. Đây là tàn cuộc Tượng. Trắng giành ưu thế rõ rệt.",
+  "arrow": "g4h5",
+  "source": "https://lichess.org/training/0WbvP"
+ },
+ {
+  "id": "L0eRva",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/4n3/8/1PK4k/8/8/8/8 w - - 1 57",
+  "image": "",
+  "options": [
+   "b6",
+   "Vd6",
+   "Vb6",
+   "Vd4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.b6 Vg6 2.b7. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Mã. Trắng giành ưu thế quyết định.",
+  "arrow": "b5b6",
+  "source": "https://lichess.org/training/0eRva"
+ },
+ {
+  "id": "L1SC62",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/8/8/8/5k2/5rp1/2R3K1 w - - 10 69",
+  "image": "",
+  "options": [
+   "Xc7",
+   "Xc3+",
+   "Xa1",
+   "Vh2"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Xc3+ Vg4 2.Vxf2 g1=H+ 3.Vxg1. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Đây là tàn cuộc Xe. Trắng giành ưu thế quyết định.",
+  "arrow": "c1c3",
+  "source": "https://lichess.org/training/1SC62"
+ },
+ {
+  "id": "L2Ed1J",
+  "level": "so-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/7b/1p1p1k2/p1pP1p2/P1P2P1K/1P6/4B3/8 w - - 5 40",
+  "image": "",
+  "options": [
+   "Vh3",
+   "Vg3",
+   "Th5",
+   "Vh5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Vh5 Tg6+ 2.Vh6. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "h4h5",
+  "source": "https://lichess.org/training/2Ed1J"
+ },
+ {
+  "id": "DG-mat-1",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tính điểm quân (H = 9, X = 5, T = M = 3, Tốt = 1), bên nào đang hơn quân?",
+  "fen": "3r1k2/pQ1n1p1p/8/3p4/4q3/bPP3P1/K2P2NP/3R3R b - - 2 24",
+  "image": "",
+  "options": [
+   "Đen hơn 3 điểm",
+   "Trắng hơn 5 điểm",
+   "Hai bên bằng điểm",
+   "Trắng hơn 3 điểm"
+  ],
+  "answer": 3,
+  "explanation": "Trắng có 27 điểm, Đen có 24 điểm (không tính Vua). Trắng hơn 3 điểm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-mat-2",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tính điểm quân (H = 9, X = 5, T = M = 3, Tốt = 1), bên nào đang hơn quân?",
+  "fen": "R7/6p1/4p3/4Pk1p/8/p1K1P2P/5rP1/8 w - - 0 35",
+  "image": "",
+  "options": [
+   "Hai bên bằng điểm",
+   "Trắng hơn 1 điểm",
+   "Trắng hơn 3 điểm",
+   "Đen hơn 1 điểm"
+  ],
+  "answer": 0,
+  "explanation": "Trắng có 9 điểm, Đen có 9 điểm (không tính Vua). Hai bên bằng điểm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-mat-3",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tính điểm quân (H = 9, X = 5, T = M = 3, Tốt = 1), bên nào đang hơn quân?",
+  "fen": "4b3/1p6/p4p2/P3pP2/1Pk3PP/4K3/8/8 w - - 1 43",
+  "image": "",
+  "options": [
+   "Trắng hơn 2 điểm",
+   "Đen hơn 2 điểm",
+   "Hai bên bằng điểm",
+   "Đen hơn 4 điểm"
+  ],
+  "answer": 1,
+  "explanation": "Trắng có 5 điểm, Đen có 7 điểm (không tính Vua). Đen hơn 2 điểm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-mat-4",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tính điểm quân (H = 9, X = 5, T = M = 3, Tốt = 1), bên nào đang hơn quân?",
+  "fen": "3r2k1/1pp2p1p/3q2p1/8/2P5/1P1n2P1/P3QPNP/3R2K1 b - - 6 28",
+  "image": "",
+  "options": [
+   "Đen hơn 1 điểm",
+   "Trắng hơn 3 điểm",
+   "Trắng hơn 1 điểm",
+   "Hai bên bằng điểm"
+  ],
+  "answer": 2,
+  "explanation": "Trắng có 23 điểm, Đen có 22 điểm (không tính Vua). Trắng hơn 1 điểm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-mat-5",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tính điểm quân (H = 9, X = 5, T = M = 3, Tốt = 1), bên nào đang hơn quân?",
+  "fen": "r1n5/2q3k1/P1p1Qpp1/4p2p/2B1P3/7P/5PP1/6K1 w - - 2 41",
+  "image": "",
+  "options": [
+   "Trắng hơn 5 điểm",
+   "Hai bên bằng điểm",
+   "Đen hơn 5 điểm",
+   "Đen hơn 7 điểm"
+  ],
+  "answer": 2,
+  "explanation": "Trắng có 17 điểm, Đen có 22 điểm (không tính Vua). Đen hơn 5 điểm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-st-1",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đến lượt Đen đi. Tình trạng của Đen là gì?",
+  "fen": "r2qkb1r/pp1n1Qpp/2p1p3/3nN1P1/2BP3P/2N5/PPb5/R1B1K2R b KQkq - 0 13",
+  "image": "",
+  "options": [
+   "Chiếu hết",
+   "Hòa pat (hết nước đi)",
+   "Bị chiếu nhưng còn nước đỡ",
+   "Không bị chiếu, vẫn còn nước đi"
+  ],
+  "answer": 0,
+  "explanation": "Đen đang bị chiếu và không có nước nào thoát chiếu, nên ván cờ kết thúc.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-st-2",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đến lượt Đen đi. Tình trạng của Đen là gì?",
+  "fen": "5k2/5P2/5K2/8/8/8/8/8 b - - 0 1",
+  "image": "",
+  "options": [
+   "Chiếu hết",
+   "Hòa pat (hết nước đi)",
+   "Bị chiếu nhưng còn nước đỡ",
+   "Không bị chiếu, vẫn còn nước đi"
+  ],
+  "answer": 1,
+  "explanation": "Đen không bị chiếu nhưng mọi ô Vua có thể tới đều bị khống chế, nên hòa pat.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-st-3",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đến lượt Đen đi. Tình trạng của Đen là gì?",
+  "fen": "7k/5Q2/6K1/8/8/p7/P7/8 b - - 0 1",
+  "image": "",
+  "options": [
+   "Chiếu hết",
+   "Hòa pat (hết nước đi)",
+   "Bị chiếu nhưng còn nước đỡ",
+   "Không bị chiếu, vẫn còn nước đi"
+  ],
+  "answer": 1,
+  "explanation": "Đen không bị chiếu, Vua hết ô đi và Tốt a3 bị chặn, nên hòa pat. Trắng hơn Hậu vẫn chỉ được hòa.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-st-4",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đến lượt Đen đi. Tình trạng của Đen là gì?",
+  "fen": "8/4B2p/1Pb4K/5p2/R1k1p2P/3r2P1/8/8 b - - 0 59",
+  "image": "",
+  "options": [
+   "Chiếu hết",
+   "Hòa pat (hết nước đi)",
+   "Bị chiếu nhưng còn nước đỡ",
+   "Không bị chiếu, vẫn còn nước đi"
+  ],
+  "answer": 2,
+  "explanation": "Đen đang bị chiếu nhưng vẫn còn nước đỡ, ví dụ Vd5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ca-1",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi, Vua và hai Xe chưa di chuyển. Trắng được nhập thành phía nào?",
+  "fen": "r1bqr1k1/pp1nbpp1/2p5/3n2P1/2BP4/P7/1PQNNPP1/R3K2R w KQ - 1 14",
+  "image": "",
+  "options": [
+   "Chỉ cánh Vua (O-O)",
+   "Chỉ cánh Hậu (O-O-O)",
+   "Cả hai phía",
+   "Không phía nào"
+  ],
+  "answer": 2,
+  "explanation": "Vua không bị chiếu và mọi ô Vua đi qua đều an toàn.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ca-2",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi, Vua và hai Xe chưa di chuyển. Trắng được nhập thành phía nào?",
+  "fen": "r3kb1r/p4ppp/b3p3/2pq4/3Q4/4BN2/PPP2PPP/R3K2R w KQkq - 0 12",
+  "image": "",
+  "options": [
+   "Chỉ cánh Vua (O-O)",
+   "Chỉ cánh Hậu (O-O-O)",
+   "Cả hai phía",
+   "Không phía nào"
+  ],
+  "answer": 1,
+  "explanation": "Vua không được đi qua hoặc tới ô bị tấn công. Ô bị Đen khống chế: f1.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ca-3",
+  "level": "so-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi, Vua và hai Xe chưa di chuyển. Trắng được nhập thành phía nào?",
+  "fen": "r3k2r/1pp2ppp/p1qb1n2/3P4/8/1P1PPp1P/PB1N1PP1/R3K2R w KQkq - 0 13",
+  "image": "",
+  "options": [
+   "Chỉ cánh Vua (O-O)",
+   "Chỉ cánh Hậu (O-O-O)",
+   "Cả hai phía",
+   "Không phía nào"
+  ],
+  "answer": 0,
+  "explanation": "Vua không được đi qua hoặc tới ô bị tấn công. Ô bị Đen khống chế: c1.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "L1jp30",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Tây Ban Nha (Ruy Lopez). Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r2q1rk1/1bp3pp/p1p2pn1/2b5/B7/2Pp2B1/PP1N1PPP/R2Q1RK1 w - - 6 14",
+  "image": "",
+  "options": [
+   "Hb3+",
+   "Txc7",
+   "Hb1",
+   "Me4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Hb3+ Vh8 2.Hxb7. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1b3",
+  "source": "https://lichess.org/training/1jp30"
+ },
+ {
+  "id": "L12Lia",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Tấn công Ấn Độ Vua. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bqkb1r/pp2pppp/2n2n2/2p1N3/Q7/6P1/PP2pPBP/RNB1K2R w KQkq - 0 8",
+  "image": "",
+  "options": [
+   "Txc6+",
+   "Mc3",
+   "Md7",
+   "Mxc6"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Mxc6 Hd1+ 2.Hxd1 exd1=X+ 3.Vxd1. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e5c6",
+  "source": "https://lichess.org/training/12Lia"
+ },
+ {
+  "id": "L0fFBb",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Gambit Hậu tiếp nhận. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "rn1qk2r/ppp2ppp/8/3Pp3/1bB1n1b1/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+  "image": "",
+  "options": [
+   "Ha4+",
+   "Tb5+",
+   "Hc2",
+   "He2"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Ha4+ Md7 2.Hxb4. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1a4",
+  "source": "https://lichess.org/training/0fFBb"
+ },
+ {
+  "id": "L04EqC",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Sicilia. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bqkb1r/pp3p1p/2n5/2p1pP2/4n3/2P5/PP4BP/RNBQK1NR w KQkq - 0 10",
+  "image": "",
+  "options": [
+   "Hg4",
+   "Hh5",
+   "Hd7+",
+   "Hxd8+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hxd8+ Vxd8 2.Txe4. Nước đi trung gian chen vào trước khi ăn lại quân. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1d8",
+  "source": "https://lichess.org/training/04EqC"
+ },
+ {
+  "id": "L1gtwV",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Tượng. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1bq1rk1/pp1nbppp/5n2/3N2B1/4p3/PB1P3P/1PP1NPP1/R2QK2R b KQ - 0 11",
+  "image": "",
+  "options": [
+   "h6",
+   "Mg4",
+   "exd3",
+   "Mxd5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Mxd5 2.Txe7 Mxe7. Đen giành ưu thế quyết định.",
+  "arrow": "f6d5",
+  "source": "https://lichess.org/training/1gtwV"
+ },
+ {
+  "id": "L1PDb5",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Sicilia. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r2qkb1r/ppnb1ppp/4p3/2p1n3/B1P5/5N2/PP3PPP/RNBQK2R w KQkq - 0 11",
+  "image": "",
+  "options": [
+   "Hxd7+",
+   "Txd7+",
+   "Mxe5",
+   "Mh4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Mxe5 Txa4 2.Hxa4+. Ăn quân không được bảo vệ đầy đủ. Trắng giành ưu thế quyết định.",
+  "arrow": "f3e5",
+  "source": "https://lichess.org/training/1PDb5"
+ },
+ {
+  "id": "L1ecig",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Scotland. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1b2rk1/ppp1qppp/2np4/b2B2Q1/4n3/2P2N2/PB3PPP/RN3RK1 w - - 0 12",
+  "image": "",
+  "options": [
+   "Hg3",
+   "Txc6",
+   "Hc1",
+   "Hxe7"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hxe7 Mxe7 2.Txe4. Loại bỏ quân phòng thủ. Nước đi trung gian chen vào trước khi ăn lại quân. Trắng giành ưu thế rõ rệt.",
+  "arrow": "g5e7",
+  "source": "https://lichess.org/training/1ecig"
+ },
+ {
+  "id": "L0oEcz",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Sicilia. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bqkb1r/pp2ppp1/5n1p/2p1p1N1/2P2P2/8/PPP3PP/RNBQK2R w KQkq - 0 9",
+  "image": "",
+  "options": [
+   "Hd2",
+   "Hxd8+",
+   "fxe5",
+   "Mf3"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Hxd8+ Vxd8 2.Mxf7+. Thu hút: dụ quân đối phương vào ô bất lợi. Trắng giành ưu thế quyết định.",
+  "arrow": "d1d8",
+  "source": "https://lichess.org/training/0oEcz"
+ },
+ {
+  "id": "OP-trung-cap-1",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+  "image": "",
+  "options": [
+   "Khai cuộc Scotland",
+   "Phòng thủ Slav",
+   "Gambit Vua",
+   "Phòng thủ Petrov"
+  ],
+  "answer": 1,
+  "explanation": "1.d4 d5 2.c4 c6 là Phòng thủ Slav. Đen giữ d5 bằng Tốt c6 và không nhốt Tượng c8.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-trung-cap-2",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+  "image": "",
+  "options": [
+   "Phòng thủ Slav",
+   "Phòng thủ Nimzo-Ấn Độ",
+   "Phòng thủ Petrov",
+   "Gambit Vua"
+  ],
+  "answer": 1,
+  "explanation": "1.d4 Mf6 2.c4 e6 3.Mc3 Tb4 là Phòng thủ Nimzo-Ấn Độ. Tượng b4 ghim Mã c3 để kiểm soát e4.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-trung-cap-3",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+  "image": "",
+  "options": [
+   "Phòng thủ Petrov",
+   "Phòng thủ Ấn Độ Vua",
+   "Phòng thủ Nimzo-Ấn Độ",
+   "Khai cuộc Scotland"
+  ],
+  "answer": 1,
+  "explanation": "1.d4 Mf6 2.c4 g6 3.Mc3 Tg7 4.e4 d6 là Phòng thủ Ấn Độ Vua. Đen nhường trung tâm rồi phản công bằng ...e5 hoặc ...c5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-trung-cap-4",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2",
+  "image": "",
+  "options": [
+   "Phòng thủ Ấn Độ Vua",
+   "Phòng thủ Slav",
+   "Phòng thủ Petrov",
+   "Gambit Vua"
+  ],
+  "answer": 3,
+  "explanation": "1.e4 e5 2.f4 là Gambit Vua. Trắng mời Tốt f4 để mở cột f và chiếm trung tâm.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-trung-cap-5",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+  "image": "",
+  "options": [
+   "Phòng thủ Nimzo-Ấn Độ",
+   "Phòng thủ Petrov",
+   "Khai cuộc Scotland",
+   "Phòng thủ Slav"
+  ],
+  "answer": 1,
+  "explanation": "1.e4 e5 2.Mf3 Mf6 là Phòng thủ Petrov. Đen phản công Tốt e4 thay vì bảo vệ e5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-trung-cap-6",
+  "level": "trung-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+  "image": "",
+  "options": [
+   "Phòng thủ Petrov",
+   "Phòng thủ Ấn Độ Vua",
+   "Khai cuộc Scotland",
+   "Gambit Vua"
+  ],
+  "answer": 2,
+  "explanation": "1.e4 e5 2.Mf3 Mc6 3.d4 là Khai cuộc Scotland. Trắng mở trung tâm ngay ở nước thứ ba.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "L2LXUi",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4n1k/pppbq1b1/4p2p/3pP3/3P3N/2P1B1Q1/PP5P/5RK1 w - - 11 27",
+  "image": "",
+  "options": [
+   "Txh6",
+   "Xxf8+",
+   "Hxg7+",
+   "Xf3"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Xxf8+ Txf8 2.Mg6+ Vh7 3.Mxe7. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Thí quân để đổi lấy lợi thế lớn hơn. Trắng giành ưu thế rõ rệt.",
+  "arrow": "f1f8",
+  "source": "https://lichess.org/training/2LXUi"
+ },
+ {
+  "id": "L0E6DM",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "6k1/pr1b2p1/2Rp1r2/3Pp1qp/P3Bn2/5P2/Q3NRPP/6K1 b - - 8 27",
+  "image": "",
+  "options": [
+   "Md3",
+   "Mh3+",
+   "Tf5",
+   "Mxe2+"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Mh3+ 2.Vf1 Mxf2. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đen giành ưu thế rõ rệt.",
+  "arrow": "f4h3",
+  "source": "https://lichess.org/training/0E6DM"
+ },
+ {
+  "id": "L18OGs",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r5k1/5pp1/b1p1pnq1/1p6/p3P3/P4P2/BPP3Q1/1K1N3R w - - 6 24",
+  "image": "",
+  "options": [
+   "Hf2",
+   "Hxg6",
+   "Hg1",
+   "Txe6"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Hxg6 fxg6 2.Txe6+ Vf8 3.Xh8+ Ve7 4.Xxa8. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Trắng giành ưu thế quyết định.",
+  "arrow": "g2g6",
+  "source": "https://lichess.org/training/18OGs"
+ },
+ {
+  "id": "L0yNyS",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/ppp1p3/5bp1/3N1b2/3nN3/3K3P/PPP2P2/3R1B1R w - - 8 18",
+  "image": "",
+  "options": [
+   "Mf4",
+   "Mxe7+",
+   "Mxc7",
+   "Mxf6+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Mxf6+ exf6 2.Vxd4 Xad8+ 3.Ve3 Xxd1 4.Tc4+ Vg7 5.Xxd1. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Thí quân để đổi lấy lợi thế lớn hơn. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d5f6",
+  "source": "https://lichess.org/training/0yNyS"
+ },
+ {
+  "id": "L2MQax",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "5rk1/Rb1q2pn/4r1Qp/1p1pPp2/2pP3B/2P5/1P1N2PP/5RK1 w - - 2 25",
+  "image": "",
+  "options": [
+   "Hh5",
+   "Mxc4",
+   "Xa4",
+   "Xxb7"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Xxb7 Hxb7 2.Hxe6+. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Trắng giành ưu thế quyết định.",
+  "arrow": "a7b7",
+  "source": "https://lichess.org/training/2MQax"
+ },
+ {
+  "id": "L08chX",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r2q1rk1/ppp2ppp/2n5/3pP3/3P1B2/2n2P2/P1B2P1P/R2Q1RK1 w - - 1 16",
+  "image": "",
+  "options": [
+   "Hd2",
+   "Txh7+",
+   "He1",
+   "Hd3"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hd3 Me2+ 2.Hxe2. Bắt quân hết đường chạy. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1d3",
+  "source": "https://lichess.org/training/08chX"
+ },
+ {
+  "id": "L0V9h0",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "3qk2r/5ppp/4p2n/Q1B5/PP3P2/3P4/2r3PP/R4RK1 b k - 0 21",
+  "image": "",
+  "options": [
+   "Hf6",
+   "Xxg2+",
+   "f5",
+   "Hxa5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Hxa5 2.bxa5 Xxc5. Loại bỏ quân phòng thủ. Đen giành ưu thế rõ rệt.",
+  "arrow": "d8a5",
+  "source": "https://lichess.org/training/0V9h0"
+ },
+ {
+  "id": "L1Itfb",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1q2r1k/pp1R1ppp/2p1n3/2b1P3/2B1N3/4B1QP/PP4P1/5RK1 b - - 0 18",
+  "image": "",
+  "options": [
+   "Td4",
+   "Hxd7",
+   "Tb6",
+   "Txe3+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Txe3+ 2.Hxe3 Hxd7. Nước đi trung gian chen vào trước khi ăn lại quân. Đen giành ưu thế rõ rệt.",
+  "arrow": "c5e3",
+  "source": "https://lichess.org/training/1Itfb"
+ },
+ {
+  "id": "L1QOXx",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r2qr1k1/1b2ppbp/p5p1/np1p3n/3P1B2/P3PN1P/BP1N1PP1/2RQK2R w K - 6 15",
+  "image": "",
+  "options": [
+   "Tg5",
+   "Tc7",
+   "Txd5",
+   "Th2"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Tc7 Hd7 2.Txa5. Cắt đường: chặn liên lạc giữa các quân đối phương. Trắng giành ưu thế quyết định.",
+  "arrow": "f4c7",
+  "source": "https://lichess.org/training/1QOXx"
+ },
+ {
+  "id": "L1Jmmt",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "1r4kb/p2bp2p/1q1p2pB/8/3rP1P1/1PN5/P1P4Q/1K1R3R b - - 0 23",
+  "image": "",
+  "options": [
+   "Xxd1+",
+   "Txg4",
+   "Hxb3+",
+   "Xc4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Xxd1+ 2.Mxd1 Hd4. Dọn đường cho quân khác hoạt động. Đen giành ưu thế rõ rệt.",
+  "arrow": "d4d1",
+  "source": "https://lichess.org/training/1Jmmt"
+ },
+ {
+  "id": "L0OkQ6",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "1k1r3r/pp3pp1/1q1bp3/B2p4/3n1P2/3B2P1/PP5N/2R1QRK1 b - - 1 20",
+  "image": "",
+  "options": [
+   "Mf3+",
+   "Mc2+",
+   "Hxb2",
+   "Mc6+"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Mf3+ 2.Vg2 Mxe1+. Chiếu đôi: Vua bắt buộc phải di chuyển. Đen giành ưu thế rõ rệt.",
+  "arrow": "d4f3",
+  "source": "https://lichess.org/training/0OkQ6"
+ },
+ {
+  "id": "L1L6zY",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3r1rk1/p1q1bppp/1p2p3/4P3/3pN1Q1/2PR4/PP4PP/5RK1 w - - 0 24",
+  "image": "",
+  "options": [
+   "Xxf7",
+   "Mc5",
+   "Mf6+",
+   "cxd4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Mf6+ Txf6 2.exf6. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Trắng giành ưu thế quyết định.",
+  "arrow": "e4f6",
+  "source": "https://lichess.org/training/1L6zY"
+ },
+ {
+  "id": "L141wP",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "7r/R4pp1/1p2k3/1B2p3/1P2n1n1/2r2N1p/P4PP1/5RK1 w - - 0 32",
+  "image": "",
+  "options": [
+   "Te2",
+   "Td7+",
+   "Xb7",
+   "Tc4+"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Td7+ Vf6 2.Txg4. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Trắng giành ưu thế rõ rệt.",
+  "arrow": "b5d7",
+  "source": "https://lichess.org/training/141wP"
+ },
+ {
+  "id": "L1itlp",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1bqnrk1/pp4pp/4pb2/3p4/5B2/1PN2N2/1PP1QPPP/R3R1K1 b - - 1 14",
+  "image": "",
+  "options": [
+   "Md6",
+   "Txc3",
+   "a5",
+   "Tg5"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Txc3 2.bxc3 Xxf4. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Đen giành ưu thế rõ rệt.",
+  "arrow": "f6c3",
+  "source": "https://lichess.org/training/1itlp"
+ },
+ {
+  "id": "L1SsNT",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "2kr1b1r/ppp3pp/1n2q1b1/1N2p3/1nP5/N3B3/PP2BPPP/R2QK2R w KQ - 2 15",
+  "image": "",
+  "options": [
+   "Hxd8+",
+   "Hb3",
+   "Mxc7",
+   "Mxa7+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Mxa7+ Vb8 2.Hxd8+. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Trắng giành ưu thế quyết định.",
+  "arrow": "b5a7",
+  "source": "https://lichess.org/training/1SsNT"
+ },
+ {
+  "id": "L1gOH8",
+  "level": "trung-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "3r1rk1/p1p2pp1/1p2b2p/1Pq1p3/P2n4/3P1NP1/4PPBP/2RQ1RK1 b - - 1 18",
+  "image": "",
+  "options": [
+   "Hb4",
+   "Hxc1",
+   "Mxb5",
+   "Hxb5"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Hxc1 2.Hxc1 Mxe2+ 3.Vh1 Mxc1. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Thu hút: dụ quân đối phương vào ô bất lợi. Đen giành ưu thế rõ rệt.",
+  "arrow": "c5c1",
+  "source": "https://lichess.org/training/1gOH8"
+ },
+ {
+  "id": "L1uNas",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "r1b1k1nQ/p1pp1p1p/2p3p1/8/4P3/2P2N2/P3KPPP/RNq4R b q - 2 12",
+  "image": "",
+  "options": [
+   "Hxh1",
+   "Ta6+",
+   "Tb7",
+   "Hd2+"
+  ],
+  "answer": 1,
+  "explanation": "1...Ta6+ 2.c4 Txc4#. Đen chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "c8a6",
+  "source": "https://lichess.org/training/1uNas"
+ },
+ {
+  "id": "L0Tmel",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "r7/pp2Q3/2pp4/1k1b4/1P3R2/4p3/P1Pq2P1/5K2 w - - 1 40",
+  "image": "",
+  "options": [
+   "a4+",
+   "Hg7",
+   "Hxb7+",
+   "c4+"
+  ],
+  "answer": 2,
+  "explanation": "1.Hxb7+ Va4 2.Ha6#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "e7b7",
+  "source": "https://lichess.org/training/0Tmel"
+ },
+ {
+  "id": "L0kiE3",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "8/p4p1k/1p4pp/2p5/4Q3/8/PP2RqPP/3rR2K b - - 5 31",
+  "image": "",
+  "options": [
+   "Hg3",
+   "Hf1+",
+   "Xxe1+",
+   "Hg1+"
+  ],
+  "answer": 1,
+  "explanation": "1...Hf1+ 2.Xxf1 Xxf1#. Đen chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "f2f1",
+  "source": "https://lichess.org/training/0kiE3"
+ },
+ {
+  "id": "L1CGZ0",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "2k5/p2r3p/1pp1rp2/3p1b2/P2P1B2/2P3P1/1RP2P1P/4RK2 b - - 1 25",
+  "image": "",
+  "options": [
+   "Th3+",
+   "Xxe1+",
+   "Txc2",
+   "Tg6"
+  ],
+  "answer": 0,
+  "explanation": "1...Th3+ 2.Vg1 Xxe1#. Đen chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "f5h3",
+  "source": "https://lichess.org/training/1CGZ0"
+ },
+ {
+  "id": "L1BVrO",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "r4kr1/3Q4/p3p2p/4P2P/8/6q1/PPP5/2KR4 w - - 1 25",
+  "image": "",
+  "options": [
+   "Xf1+",
+   "Hf7+",
+   "Xh1",
+   "Hh7"
+  ],
+  "answer": 0,
+  "explanation": "1.Xf1+ Hf4+ 2.Xxf4#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "d1f1",
+  "source": "https://lichess.org/training/1BVrO"
+ },
+ {
+  "id": "L0xGFM",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "6rk/p4b1p/1p1qN2Q/8/P2P4/7P/2r3B1/4R1K1 w - - 0 39",
+  "image": "",
+  "options": [
+   "Xe2",
+   "Hg5",
+   "Hxh7+",
+   "Hf6+"
+  ],
+  "answer": 3,
+  "explanation": "1.Hf6+ Xg7 2.Hxg7#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "h6f6",
+  "source": "https://lichess.org/training/0xGFM"
+ },
+ {
+  "id": "L0htlS",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "8/1p5R/1k1q1p2/2b5/P2pQ1p1/5n2/2P2P1P/7K w - - 9 38",
+  "image": "",
+  "options": [
+   "a5+",
+   "Vg2",
+   "Hxb7+",
+   "Hd5"
+  ],
+  "answer": 2,
+  "explanation": "1.Hxb7+ Va5 2.Hb5#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "e4b7",
+  "source": "https://lichess.org/training/0htlS"
+ },
+ {
+  "id": "L0MWct",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "r4rk1/3p1p1p/6pQ/1b1N1P2/pp2P3/1P6/q5P1/1RKR4 w - - 0 36",
+  "image": "",
+  "options": [
+   "Mf6+",
+   "fxg6",
+   "Xb2",
+   "Me7+"
+  ],
+  "answer": 0,
+  "explanation": "1.Mf6+ Vh8 2.Hxh7#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "d5f6",
+  "source": "https://lichess.org/training/0MWct"
+ },
+ {
+  "id": "L0Facz",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "r1b1r1k1/pppp1p1p/5bp1/6BP/8/P7/1PP1Q2P/1R2KBq1 w - - 0 18",
+  "image": "",
+  "options": [
+   "Hxe8+",
+   "Txf6",
+   "hxg6",
+   "He3"
+  ],
+  "answer": 0,
+  "explanation": "1.Hxe8+ Vg7 2.h6#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "e2e8",
+  "source": "https://lichess.org/training/0Facz"
+ },
+ {
+  "id": "L1OUIb",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "1k4r1/pp2nR2/3qP2p/1QNp2r1/3P4/8/PP5P/2R4K b - - 5 30",
+  "image": "",
+  "options": [
+   "Hxh2+",
+   "Xg1+",
+   "b6",
+   "Hf4"
+  ],
+  "answer": 0,
+  "explanation": "1...Hxh2+ 2.Vxh2 Xh5#. Đen chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "d6h2",
+  "source": "https://lichess.org/training/1OUIb"
+ },
+ {
+  "id": "L1l4GD",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "5k2/7p/6p1/1p1BQ3/1q6/8/8/6K1 w - - 2 49",
+  "image": "",
+  "options": [
+   "Hh8+",
+   "He8+",
+   "Hh5",
+   "Hf6+"
+  ],
+  "answer": 3,
+  "explanation": "1.Hf6+ Ve8 2.Tc6#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "e5f6",
+  "source": "https://lichess.org/training/1l4GD"
+ },
+ {
+  "id": "L0n2bv",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "6k1/p4pp1/5Q1p/1pp1q2P/3p2R1/6P1/PPP2P1K/4r3 w - - 1 26",
+  "image": "",
+  "options": [
+   "Xxg7+",
+   "Xh4",
+   "Hxg7+",
+   "Hxh6"
+  ],
+  "answer": 0,
+  "explanation": "1.Xxg7+ Vh8 2.Hxh6#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "g4g7",
+  "source": "https://lichess.org/training/0n2bv"
+ },
+ {
+  "id": "L02kCY",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "8/8/8/7p/p1b4k/P6P/2p3P1/2B3K1 w - - 8 47",
+  "image": "",
+  "options": [
+   "Vf2",
+   "Tg5+",
+   "Vh1",
+   "Vh2"
+  ],
+  "answer": 3,
+  "explanation": "1.Vh2 Tf1 2.g3#. Trắng chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "g1h2",
+  "source": "https://lichess.org/training/02kCY"
+ },
+ {
+  "id": "L2BYNr",
+  "level": "trung-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 2 nước?",
+  "fen": "6k1/8/4N3/P6p/2r4P/P2R1Pp1/4nP2/5R1K b - - 0 48",
+  "image": "",
+  "options": [
+   "g2+",
+   "Mc1",
+   "Xxh4+",
+   "Xc7"
+  ],
+  "answer": 2,
+  "explanation": "1...Xxh4+ 2.Vg2 Xh2#. Đen chiếu hết sau 2 nước dù đối phương đỡ thế nào.",
+  "arrow": "c4h4",
+  "source": "https://lichess.org/training/2BYNr"
+ },
+ {
+  "id": "L0RBI2",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/2K5/8/kpp5/2P5/1P6/8 w - - 0 73",
+  "image": "",
+  "options": [
+   "b3+",
+   "Vd7",
+   "cxb4",
+   "Vc5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Vc5 bxc3 2.bxc3 Va5 3.Vxc4. Đây là tàn cuộc Tốt. Trắng giành ưu thế quyết định.",
+  "arrow": "c6c5",
+  "source": "https://lichess.org/training/0RBI2"
+ },
+ {
+  "id": "L0qADe",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/2p5/7p/b1KP2kP/P7/6pB/8/8 w - - 2 60",
+  "image": "",
+  "options": [
+   "Tg2",
+   "Tf1",
+   "Vd4",
+   "Vb5"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Vb5 Te1 2.a5 Vxh5 3.a6. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "c5b5",
+  "source": "https://lichess.org/training/0qADe"
+ },
+ {
+  "id": "L12Khg",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "6k1/5pp1/4p2p/PP6/5P2/4n1PP/8/6K1 w - - 1 47",
+  "image": "",
+  "options": [
+   "Vf2",
+   "g4",
+   "b6",
+   "f5"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.b6 Mc4 2.b7 Mxa5 3.b8=H+. Đưa Tốt tới phong cấp. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Mã. Trắng giành ưu thế quyết định.",
+  "arrow": "b5b6",
+  "source": "https://lichess.org/training/12Khg"
+ },
+ {
+  "id": "L04POP",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/5Q2/3p4/2p3p1/P5k1/1P1q4/8/6K1 w - - 1 49",
+  "image": "",
+  "options": [
+   "Hd7+",
+   "Hf2",
+   "Hf4+",
+   "Hc4+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hc4+ Hxc4 2.bxc4 Vf5 3.a5. Đây là tàn cuộc Hậu. Trắng giành ưu thế quyết định.",
+  "arrow": "f7c4",
+  "source": "https://lichess.org/training/04POP"
+ },
+ {
+  "id": "L0WwfO",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/4p1pp/4P1k1/3K2P1/7P/8/8 w - - 1 46",
+  "image": "",
+  "options": [
+   "Ve3",
+   "Vc4",
+   "Vc5",
+   "h4+"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Vc5 Vh4 2.Vd6 Vxh3 3.Vxe6. Đây là tàn cuộc Tốt. Trắng giành ưu thế quyết định.",
+  "arrow": "d4c5",
+  "source": "https://lichess.org/training/0WwfO"
+ },
+ {
+  "id": "L2KuaN",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/3rk1pp/5p2/2K5/8/6RP/5PP1/8 w - - 7 63",
+  "image": "",
+  "options": [
+   "Xxg7+",
+   "Xg6",
+   "Xe3+",
+   "Vb4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Xxg7+ Ve6 2.Xxd7. Đây là tàn cuộc Xe. Trắng giành ưu thế quyết định.",
+  "arrow": "g3g7",
+  "source": "https://lichess.org/training/2KuaN"
+ },
+ {
+  "id": "L1AgCa",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/3k4/1p2p3/p1p3b1/P1P3Pp/1P6/5BK1/8 w - - 2 51",
+  "image": "",
+  "options": [
+   "Vh3",
+   "Vf1",
+   "Txh4",
+   "Vh2"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Vh3 Vd6 2.Txh4. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "g2h3",
+  "source": "https://lichess.org/training/1AgCa"
+ },
+ {
+  "id": "L0GABO",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "3N4/8/5kp1/1pp2p2/2P5/6PP/7K/8 b - - 0 42",
+  "image": "",
+  "options": [
+   "Ve7",
+   "Vg5",
+   "b4",
+   "bxc4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...b4 2.Mb7 b3 3.Mxc5 b2. Tận dụng Tốt đã tiến sâu. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đây là tàn cuộc Mã. Đen giành ưu thế quyết định.",
+  "arrow": "b5b4",
+  "source": "https://lichess.org/training/0GABO"
+ },
+ {
+  "id": "L1eRYQ",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/1p6/4k2p/P3P1P1/4K3/8/8/8 b - - 0 48",
+  "image": "",
+  "options": [
+   "hxg5",
+   "h5",
+   "Ve7",
+   "b6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...hxg5 2.Vd4 g4 3.Ve4 g3. Zugzwang: đối phương buộc phải đi một nước làm xấu thế cờ của mình. Đây là tàn cuộc Tốt. Đen giành ưu thế quyết định.",
+  "arrow": "h6g5",
+  "source": "https://lichess.org/training/1eRYQ"
+ },
+ {
+  "id": "L29S76",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/8/p2r2pk/2R5/3RK3/1p4P1/8/8 b - - 0 46",
+  "image": "",
+  "options": [
+   "b2",
+   "Xb6",
+   "Xe6+",
+   "Xxd4+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Xxd4+ 2.Vxd4 b2 3.g4 b1=H. Đưa Tốt tới phong cấp. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Xe. Đen giành ưu thế quyết định.",
+  "arrow": "d6d4",
+  "source": "https://lichess.org/training/29S76"
+ },
+ {
+  "id": "L233yU",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3k4/1p4N1/2p1P3/p2p1Pp1/3n4/8/1P4K1/8 w - - 0 38",
+  "image": "",
+  "options": [
+   "e7+",
+   "Vh3",
+   "Vg3",
+   "f6"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.f6 Mxe6 2.Mxe6+ Ve8 3.Mxg5. Đây là tàn cuộc Mã. Trắng giành ưu thế quyết định.",
+  "arrow": "f5f6",
+  "source": "https://lichess.org/training/233yU"
+ },
+ {
+  "id": "L0cYRJ",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/1PK5/6R1/7p/6pk/8/8/2r5 w - - 2 53",
+  "image": "",
+  "options": [
+   "Vd8",
+   "Xc6",
+   "Vd7",
+   "Vb8"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Xc6 Xb1 2.Xb6 Xxb6 3.Vxb6 Vh3 4.b8=H. Đưa Tốt tới phong cấp. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Xe. Trắng giành ưu thế quyết định.",
+  "arrow": "g6c6",
+  "source": "https://lichess.org/training/0cYRJ"
+ },
+ {
+  "id": "L2F6vI",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "b7/5p2/P7/4B3/3P4/4K3/6kp/8 w - - 0 62",
+  "image": "",
+  "options": [
+   "Txh2",
+   "d5",
+   "Tb8",
+   "Vd2"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.Txh2 Vxh2 2.Vf4 Vg2 3.Ve5. Thí quân để đổi lấy lợi thế lớn hơn. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "e5h2",
+  "source": "https://lichess.org/training/2F6vI"
+ },
+ {
+  "id": "L1VbaA",
+  "level": "trung-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "N7/p3n1K1/2k5/8/7P/P7/8/8 b - - 0 49",
+  "image": "",
+  "options": [
+   "a6",
+   "Mc8",
+   "Mf5+",
+   "Vb7"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Mf5+ 2.Vf7 Mxh4 3.a4 Vb7. Đây là tàn cuộc Mã. Đen giành ưu thế quyết định.",
+  "arrow": "e7f5",
+  "source": "https://lichess.org/training/1VbaA"
+ },
+ {
+  "id": "DG-ps-1",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Trắng là Tốt thông?",
+  "fen": "5rk1/5rp1/p1bPpn2/1p4KP/1P1P4/P7/1P2QR2/5R2 b - - 0 36",
+  "image": "",
+  "options": [
+   "h5",
+   "d6",
+   "a3",
+   "d4"
+  ],
+  "answer": 1,
+  "explanation": "Tốt d6 là Tốt thông: phía trước trên cùng cột và hai cột bên cạnh không có Tốt đối phương nào chặn hoặc ăn được.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ps-2",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Đen là Tốt thông?",
+  "fen": "r5k1/p1q2R1r/3p2pQ/1ppPp1B1/2P5/1P5P/P7/5RK1 b - - 0 32",
+  "image": "",
+  "options": [
+   "a7",
+   "b5",
+   "e5",
+   "g6"
+  ],
+  "answer": 2,
+  "explanation": "Tốt e5 là Tốt thông: phía trước trên cùng cột và hai cột bên cạnh không có Tốt đối phương nào chặn hoặc ăn được.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ps-3",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Trắng là Tốt thông?",
+  "fen": "6k1/2Q2pp1/5n1p/4p3/2PqP3/3P3P/r4PP1/1R4K1 w - - 0 29",
+  "image": "",
+  "options": [
+   "h3",
+   "c4",
+   "f2",
+   "d3"
+  ],
+  "answer": 1,
+  "explanation": "Tốt c4 là Tốt thông: phía trước trên cùng cột và hai cột bên cạnh không có Tốt đối phương nào chặn hoặc ăn được.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ps-4",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Đen là Tốt thông?",
+  "fen": "4r1k1/2p2ppp/2q5/4P3/1P1p1P2/RB1Pp3/1P4QP/6K1 b - - 0 23",
+  "image": "",
+  "options": [
+   "h7",
+   "g7",
+   "d4",
+   "e3"
+  ],
+  "answer": 3,
+  "explanation": "Tốt e3 là Tốt thông: phía trước trên cùng cột và hai cột bên cạnh không có Tốt đối phương nào chặn hoặc ăn được.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-ps-5",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Trắng là Tốt thông?",
+  "fen": "7k/1b5p/p2q1r2/1p2Q3/6P1/P4P2/1P4PK/4R3 w - - 1 35",
+  "image": "",
+  "options": [
+   "a3",
+   "b2",
+   "g4",
+   "f3"
+  ],
+  "answer": 3,
+  "explanation": "Tốt f3 là Tốt thông: phía trước trên cùng cột và hai cột bên cạnh không có Tốt đối phương nào chặn hoặc ăn được.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-is-1",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Trắng là Tốt cô lập?",
+  "fen": "5r2/2p2k2/Pn2p3/1P1pK3/3P2P1/2P5/3N4/R7 b - - 4 33",
+  "image": "",
+  "options": [
+   "g4",
+   "a6",
+   "c3",
+   "d4"
+  ],
+  "answer": 0,
+  "explanation": "Tốt g4 là Tốt cô lập: hai cột bên cạnh không có Tốt cùng màu nào để bảo vệ.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-is-2",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Đen là Tốt cô lập?",
+  "fen": "k6r/pp4p1/1r6/2Q5/3p4/q2P2Pp/1PR1PP1P/1K3BR1 b - - 0 26",
+  "image": "",
+  "options": [
+   "b7",
+   "d4",
+   "h3",
+   "g7"
+  ],
+  "answer": 1,
+  "explanation": "Tốt d4 là Tốt cô lập: hai cột bên cạnh không có Tốt cùng màu nào để bảo vệ.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-is-3",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Trắng là Tốt cô lập?",
+  "fen": "3r2k1/1b1p2pp/p1q1p1p1/1p4N1/2nQN3/P3P3/1PP3PP/5RK1 w - - 4 19",
+  "image": "",
+  "options": [
+   "e3",
+   "h2",
+   "c2",
+   "b2"
+  ],
+  "answer": 0,
+  "explanation": "Tốt e3 là Tốt cô lập: hai cột bên cạnh không có Tốt cùng màu nào để bảo vệ.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-is-4",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tốt nào của Đen là Tốt cô lập?",
+  "fen": "r1bq1rk1/4npp1/p3p2p/8/2B5/B7/P1P1QPPP/3RK2R b K - 2 15",
+  "image": "",
+  "options": [
+   "f7",
+   "e6",
+   "a6",
+   "h6"
+  ],
+  "answer": 2,
+  "explanation": "Tốt a6 là Tốt cô lập: hai cột bên cạnh không có Tốt cùng màu nào để bảo vệ.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-of-1",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Cột nào là cột mở (không có Tốt của cả hai bên)?",
+  "fen": "1kbr3r/1pq2pp1/pRn1p2p/4P3/P7/2PBQN2/5PPP/R5K1 b - - 1 20",
+  "image": "",
+  "options": [
+   "Cột d",
+   "Cột h",
+   "Cột a",
+   "Cột g"
+  ],
+  "answer": 0,
+  "explanation": "Cột d không có Tốt của bên nào. Xe nên chiếm cột mở để xâm nhập trận địa đối phương.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-of-2",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Cột nào là cột mở (không có Tốt của cả hai bên)?",
+  "fen": "3r3r/p4pk1/1p2pb1p/8/2b1B1NP/P1P3P1/1P3PK1/1R1R4 b - - 6 32",
+  "image": "",
+  "options": [
+   "Cột c",
+   "Cột d",
+   "Cột h",
+   "Cột e"
+  ],
+  "answer": 1,
+  "explanation": "Cột d không có Tốt của bên nào. Xe nên chiếm cột mở để xâm nhập trận địa đối phương.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-of-3",
+  "level": "trung-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Cột nào là cột mở (không có Tốt của cả hai bên)?",
+  "fen": "r1b1kb1r/ppp2ppp/3p4/3P4/4NPn1/6P1/PPP1B1qP/R1BQK2R w KQkq - 3 13",
+  "image": "",
+  "options": [
+   "Cột h",
+   "Cột f",
+   "Cột c",
+   "Cột e"
+  ],
+  "answer": 3,
+  "explanation": "Cột e không có Tốt của bên nào. Xe nên chiếm cột mở để xâm nhập trận địa đối phương.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "L03bV3",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Gambit Vua từ chối. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bq1rk1/1pp1nppp/1pnp4/4p1N1/2B1PP2/8/PPPP2PP/R1BQK2R w KQ - 2 9",
+  "image": "",
+  "options": [
+   "Hg4",
+   "d4",
+   "Hh5",
+   "Mxf7"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Hh5 h6 2.Mxf7. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1h5",
+  "source": "https://lichess.org/training/03bV3"
+ },
+ {
+  "id": "L241rc",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Tốt Hậu. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2qk2r/1p2bppp/p4n2/2P1n3/1P1N4/P2pP3/NB3PPP/2RQK2R b Kkq - 3 15",
+  "image": "",
+  "options": [
+   "Hxd4",
+   "Hd5",
+   "d2+",
+   "Hd7"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Hd5 2.O-O Hxa2 3.Hb3 Hxb3. Đen giành ưu thế rõ rệt.",
+  "arrow": "d8d5",
+  "source": "https://lichess.org/training/241rc"
+ },
+ {
+  "id": "L1otGa",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Ý. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bq1rk1/ppp1bpp1/3p1n1p/3NQ3/2B1P3/8/PPP2PPP/R1B1K2R w KQ - 0 10",
+  "image": "",
+  "options": [
+   "Mxc7",
+   "Mxe7+",
+   "Hc3",
+   "Hxe7"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hxe7 Mxd5 2.Hxd8. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e5e7",
+  "source": "https://lichess.org/training/1otGa"
+ },
+ {
+  "id": "L1a9nv",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Bird. Đen đi. Nước nào mạnh nhất?",
+  "fen": "rn2k2r/pbpp1ppp/1p2p3/8/3Q1P2/3P1NPP/PqP3B1/RN2K2R b KQkq - 1 11",
+  "image": "",
+  "options": [
+   "Hxd4",
+   "Ha3",
+   "Hc3+",
+   "Hxc2"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Hxd4 2.Mxd4 Txg2. Đen giành ưu thế rõ rệt.",
+  "arrow": "b2d4",
+  "source": "https://lichess.org/training/1a9nv"
+ },
+ {
+  "id": "L13ZTh",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Anh. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "rb3rk1/1bq2ppp/1p2pn2/np1P2N1/2P5/P7/1B2BPPP/RQ1R2K1 w - - 2 19",
+  "image": "",
+  "options": [
+   "d6",
+   "Txf6",
+   "Mf3",
+   "dxe6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1.d6 Hc6 2.Tf3. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d5d6",
+  "source": "https://lichess.org/training/13ZTh"
+ },
+ {
+  "id": "L0aeR1",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Gambit Vua. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bqk1nr/pppp2pp/8/2b1p3/2BnPP2/8/PPP3PP/RNBQK2R w KQkq - 0 7",
+  "image": "",
+  "options": [
+   "Hg4",
+   "fxe5",
+   "Hh5+",
+   "c3"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Hh5+ g6 2.Hxe5+ He7 3.Hxh8 Hxe4+ 4.Vf1 Mxc2 5.Hxg8+. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d1h5",
+  "source": "https://lichess.org/training/0aeR1"
+ },
+ {
+  "id": "L1mnIm",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Ấn Độ. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1bqk2r/ppp3bp/3p1pp1/7n/4P1nB/2N5/PPPQBPPP/2KR2NR b kq - 1 11",
+  "image": "",
+  "options": [
+   "c6",
+   "Mxf2",
+   "Th6",
+   "Tf8"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Th6 2.Hxh6 Mxh6. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đen giành ưu thế rõ rệt.",
+  "arrow": "g7h6",
+  "source": "https://lichess.org/training/1mnIm"
+ },
+ {
+  "id": "L1V8tt",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Sicilia. Đen đi. Nước nào mạnh nhất?",
+  "fen": "1rbq1rk1/1p2ppbp/pN3np1/3P4/5B2/2N5/PP3PPP/R2Q1RK1 b - - 6 16",
+  "image": "",
+  "options": [
+   "Hxd5",
+   "Hc7",
+   "Hxb6",
+   "e5"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Hxb6 2.Txb8 Tg4. Thí quân để đổi lấy lợi thế lớn hơn. Đen giành ưu thế quyết định.",
+  "arrow": "d8b6",
+  "source": "https://lichess.org/training/1V8tt"
+ },
+ {
+  "id": "L2CcwY",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Tượng. Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2qkb1r/1pp2p2/p1n2npp/8/2BBP1b1/2N5/PPP1N1PP/R2Q1RK1 b kq - 0 11",
+  "image": "",
+  "options": [
+   "Mxd4",
+   "Hxd4+",
+   "Txe2",
+   "Mb4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Mxd4 2.Hxd4 Hxd4+ 3.Mxd4 Tc5 4.Vh1 Txd4. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đen giành ưu thế quyết định.",
+  "arrow": "c6d4",
+  "source": "https://lichess.org/training/2CcwY"
+ },
+ {
+  "id": "L0wvZD",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ từ khai cuộc Pháp. Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r3k1nr/p4ppp/bqp1N3/3pP3/8/4b3/P1PN1PPP/R2QR1K1 w kq - 0 13",
+  "image": "",
+  "options": [
+   "Md8",
+   "Mxg7+",
+   "Xxe3",
+   "Mc7+"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Mxg7+ Vf8 2.Xxe3. Nước đi trung gian chen vào trước khi ăn lại quân. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e6g7",
+  "source": "https://lichess.org/training/0wvZD"
+ },
+ {
+  "id": "OP-cao-cap-1",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+  "image": "",
+  "options": [
+   "Khai cuộc Catalan",
+   "Phòng thủ Grünfeld",
+   "Gambit Benko",
+   "Sicilia, biến Najdorf"
+  ],
+  "answer": 3,
+  "explanation": "1.e4 c5 2.Mf3 d6 3.d4 cxd4 4.Mxd4 Mf6 5.Mc3 a6 là Sicilia, biến Najdorf. Nước ...a6 kiểm soát b5 và chuẩn bị ...e5 hoặc ...b5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-cao-cap-2",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+  "image": "",
+  "options": [
+   "Khai cuộc Catalan",
+   "Sicilia, biến Najdorf",
+   "Phòng thủ Grünfeld",
+   "Gambit Benko"
+  ],
+  "answer": 2,
+  "explanation": "1.d4 Mf6 2.c4 g6 3.Mc3 d5 là Phòng thủ Grünfeld. Đen đánh thẳng vào trung tâm bằng ...d5.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-cao-cap-3",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/6P1/PP2PPBP/RNBQK1NR b KQkq - 1 4",
+  "image": "",
+  "options": [
+   "Sicilia, biến Najdorf",
+   "Gambit Benko",
+   "Khai cuộc Catalan",
+   "Phòng thủ Grünfeld"
+  ],
+  "answer": 2,
+  "explanation": "1.d4 Mf6 2.c4 e6 3.g3 d5 4.Tg2 là Khai cuộc Catalan. Tượng g2 gây áp lực trên đường chéo dài.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "OP-cao-cap-4",
+  "level": "cao-cap",
+  "category": "Khai cuộc",
+  "question": "Thế cờ trên bàn thuộc khai cuộc nào?",
+  "fen": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+  "image": "",
+  "options": [
+   "Khai cuộc Catalan",
+   "Gambit Benko",
+   "Sicilia, biến Najdorf",
+   "Phòng thủ Grünfeld"
+  ],
+  "answer": 1,
+  "explanation": "1.d4 Mf6 2.c4 c5 3.d5 b5 là Gambit Benko. Đen thí Tốt b để có áp lực lâu dài trên cột a và b.",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "L215M8",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "3r4/Q7/5k1b/2Pp1p1p/P3p3/2P1Pq2/3K1Pr1/1R3R2 w - - 1 29",
+  "image": "",
+  "options": [
+   "Hb6+",
+   "Xb3",
+   "Ve1",
+   "Xb6+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Xb6+ Vg5 2.He7+ Vg4 3.Xg6+ Vh3 4.Xh1+. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế quyết định.",
+  "arrow": "b1b6",
+  "source": "https://lichess.org/training/215M8"
+ },
+ {
+  "id": "L2LbmJ",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "4r1k1/2pb1ppp/1p1r1n2/qN6/P3P3/2NPQ2P/1PPK1PP1/R6R b - - 2 20",
+  "image": "",
+  "options": [
+   "Md5",
+   "Mxe4+",
+   "Txh3",
+   "Xxe4"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Mxe4+ 2.Vc1 Mxc3. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Đen giành ưu thế rõ rệt.",
+  "arrow": "f6e4",
+  "source": "https://lichess.org/training/2LbmJ"
+ },
+ {
+  "id": "L13tYd",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "7r/5p2/b3pkp1/3pN1q1/Q2P3p/B2P1P1P/R4K2/1r6 w - - 0 34",
+  "image": "",
+  "options": [
+   "Mg4+",
+   "Md7+",
+   "Te7+",
+   "Tb4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Te7+ Vf5 2.Txg5. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Trắng giành ưu thế quyết định.",
+  "arrow": "a3e7",
+  "source": "https://lichess.org/training/13tYd"
+ },
+ {
+  "id": "L0gXFW",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "1k1r1b1r/ppp2p1p/4q1B1/4n1p1/1PPp4/P4PBP/2Q2PP1/RN2R1K1 b - - 0 17",
+  "image": "",
+  "options": [
+   "Mg4",
+   "Hxg6",
+   "Hxc4",
+   "Mxf3+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Mxf3+ 2.gxf3 Hxe1+. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Đen giành ưu thế quyết định.",
+  "arrow": "e5f3",
+  "source": "https://lichess.org/training/0gXFW"
+ },
+ {
+  "id": "L1hjyl",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r1b1k2r/1p3pp1/p2Bpn1p/4q3/P3P3/3B1P2/2P3PP/1R1QK2R b Kkq - 0 16",
+  "image": "",
+  "options": [
+   "Hxh2",
+   "Hg3+",
+   "Ha5+",
+   "Hxd6"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Hxd6 2.Tb5+ Ve7. Ăn quân không được bảo vệ đầy đủ. Đen giành ưu thế quyết định.",
+  "arrow": "e5d6",
+  "source": "https://lichess.org/training/1hjyl"
+ },
+ {
+  "id": "L1Lwfh",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4r1k/1bqnb2p/p5p1/P1p1p3/8/1BB4P/1P2QPP1/3RR1K1 w - - 0 26",
+  "image": "",
+  "options": [
+   "Xb1",
+   "Hxe5+",
+   "Xxd7",
+   "Te6"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.Xxd7 Hxd7 2.Hxe5+ Tf6 3.Hxf6+ Xxf6 4.Txf6+. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Loại bỏ quân phòng thủ. Trắng giành ưu thế quyết định.",
+  "arrow": "d1d7",
+  "source": "https://lichess.org/training/1Lwfh"
+ },
+ {
+  "id": "L2K2EH",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "1rb1k2r/pp2nppp/8/2pp4/3N1q2/2P2B2/PPQ2P1P/1K2R2R w k - 0 18",
+  "image": "",
+  "options": [
+   "Xxe7+",
+   "Ha4+",
+   "Hc1",
+   "Hxh7"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Ha4+ Td7 2.Xxe7+ Vxe7 3.Mc6+ Txc6 4.Hxf4. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Thu hút: dụ quân đối phương vào ô bất lợi. Trắng giành ưu thế quyết định.",
+  "arrow": "c2a4",
+  "source": "https://lichess.org/training/2K2EH"
+ },
+ {
+  "id": "L1iBDL",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "1r1qnk1r/2p3p1/2Qbpp1p/3p4/1P1P1B2/2PbPN1P/P2N1PP1/R3R1K1 b - - 3 16",
+  "image": "",
+  "options": [
+   "g5",
+   "Tb5",
+   "Txf4",
+   "Tb1"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Tb5 2.Txd6+ cxd6 3.Hxb5 Xxb5. Bắt quân hết đường chạy. Đen giành ưu thế rõ rệt.",
+  "arrow": "d3b5",
+  "source": "https://lichess.org/training/1iBDL"
+ },
+ {
+  "id": "L0xYBV",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "2Bq1rk1/1b3p2/3p2p1/p1p5/Pp4N1/3P2NP/2PQ2P1/b4RK1 b - - 0 23",
+  "image": "",
+  "options": [
+   "Td4+",
+   "Txc8",
+   "Tc3",
+   "Tf6"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Td4+ 2.Vh1 Txc8. Nước đi trung gian chen vào trước khi ăn lại quân. Đen giành ưu thế rõ rệt.",
+  "arrow": "a1d4",
+  "source": "https://lichess.org/training/0xYBV"
+ },
+ {
+  "id": "L0tuP1",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "6Nk/ppr3p1/3bR2p/2p5/6Pq/PP6/1B3P2/Q3R1K1 b - - 0 34",
+  "image": "",
+  "options": [
+   "Hg3+",
+   "Th2+",
+   "Hxg4+",
+   "He7"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Hxg4+ 2.Vf1 Hh3+ 3.Ve2 Hxe6+. Cắt đường: chặn liên lạc giữa các quân đối phương. Đen giành ưu thế quyết định.",
+  "arrow": "h4g4",
+  "source": "https://lichess.org/training/0tuP1"
+ },
+ {
+  "id": "L1ITP0",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r2q1rk1/ppp1n1pN/3pb3/4Pp1Q/8/3B4/PPP3PP/R3K2n w Q - 0 16",
+  "image": "",
+  "options": [
+   "Tc4",
+   "Mg5",
+   "Mf6+",
+   "Hf7+"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Mg5 Xe8 2.Hh7+ Vf8 3.Mxe6+. Dọn đường cho quân khác hoạt động. Trắng giành ưu thế quyết định.",
+  "arrow": "h7g5",
+  "source": "https://lichess.org/training/1ITP0"
+ },
+ {
+  "id": "L1BO2d",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r2k3r/3p1Q2/pppq2pp/3Bb2n/PP5N/2PP4/6PP/R1B2RK1 b - - 0 19",
+  "image": "",
+  "options": [
+   "Hxb4",
+   "Txh2+",
+   "Xe8",
+   "Tf6"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Txh2+ 2.Vh1 Mg3+ 3.Vxh2 Mxf1+ 4.Vg1 Xf8 5.Tf4 Hxf4 6.Hxf4 Xxf4 7.Mxg6 Xf6. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Chiếu đôi: Vua bắt buộc phải di chuyển. Đen giành ưu thế rõ rệt.",
+  "arrow": "e5h2",
+  "source": "https://lichess.org/training/1BO2d"
+ },
+ {
+  "id": "L28S7X",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/1p1n2pp/1bp2p2/3p1P2/Pp5q/3p2P1/1BPPQP1P/R4R1K w - - 0 19",
+  "image": "",
+  "options": [
+   "Hh5",
+   "He6+",
+   "cxd3",
+   "gxh4"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.He6+ Vh8 2.gxh4. Đòn chĩa đôi: một quân tấn công cùng lúc hai mục tiêu. Trắng giành ưu thế rõ rệt.",
+  "arrow": "e2e6",
+  "source": "https://lichess.org/training/28S7X"
+ },
+ {
+  "id": "L0vsyv",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "r4rk1/p4ppp/8/2p1b3/B2n1Pb1/2NP2q1/PPP3P1/R1B1QRK1 b - - 1 16",
+  "image": "",
+  "options": [
+   "Me6",
+   "Hf2+",
+   "Hxe1",
+   "Mf3+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Mf3+ 2.Xxf3 Hxe1+. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Đen giành ưu thế quyết định.",
+  "arrow": "d4f3",
+  "source": "https://lichess.org/training/0vsyv"
+ },
+ {
+  "id": "L0nlrM",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "r1bQ3R/pp4q1/4n1k1/3p1p1n/5P2/2P5/P5P1/R5K1 w - - 0 36",
+  "image": "",
+  "options": [
+   "Xxh5",
+   "He8+",
+   "Hh4",
+   "Hg8"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.He8+ Vf6 2.Hxh5. Đòn xiên: quân giá trị cao phải tránh và để lộ quân phía sau. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Trắng giành ưu thế rõ rệt.",
+  "arrow": "d8e8",
+  "source": "https://lichess.org/training/0nlrM"
+ },
+ {
+  "id": "L0lXTn",
+  "level": "cao-cap",
+  "category": "Chiến thuật",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "4r3/1p1b1pbk/p2ppq1n/7Q/4P3/2rB1P2/PPP5/2KR3R w - - 0 22",
+  "image": "",
+  "options": [
+   "bxc3",
+   "e5+",
+   "Hg6+",
+   "Hh2"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.e5+ Xxd3 2.exf6 Xxd1+ 3.Vxd1. Tấn công mở: quân di chuyển mở đường cho quân phía sau. Trắng giành ưu thế quyết định.",
+  "arrow": "e4e5",
+  "source": "https://lichess.org/training/0lXTn"
+ },
+ {
+  "id": "L1DOWO",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "r1b2rk1/pp2ppbp/1q1p2p1/2nP4/4PP2/2N4P/PPB1NKP1/1RBQ3R b - - 0 13",
+  "image": "",
+  "options": [
+   "Mxe4+",
+   "Mb3+",
+   "Txc3",
+   "Me6+"
+  ],
+  "answer": 0,
+  "explanation": "1...Mxe4+ 2.Vf3 Hf2+ 3.Vxe4 Tf5#. Đen chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "c5e4",
+  "source": "https://lichess.org/training/1DOWO"
+ },
+ {
+  "id": "L1fNi3",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "q3r1k1/6pp/3Q4/p7/P2R4/2r1B1P1/5P1P/4RK2 b - - 0 35",
+  "image": "",
+  "options": [
+   "Hg2+",
+   "Hb7",
+   "Hh1+",
+   "Xcxe3"
+  ],
+  "answer": 2,
+  "explanation": "1...Hh1+ 2.Ve2 Xexe3+ 3.fxe3 Hg2+ 4.Vd1 Hc2#. Đen chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "a8h1",
+  "source": "https://lichess.org/training/1fNi3"
+ },
+ {
+  "id": "L0yl1n",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "5Q2/8/3pp1p1/1b1p2kp/p1qP4/p7/2r3PP/KR6 w - - 3 43",
+  "image": "",
+  "options": [
+   "He7+",
+   "h3",
+   "Hf4+",
+   "h4+"
+  ],
+  "answer": 3,
+  "explanation": "1.h4+ Vg4 2.Hf3+ Vxh4 3.Hf4#. Trắng chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "h2h4",
+  "source": "https://lichess.org/training/0yl1n"
+ },
+ {
+  "id": "L27rLm",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "r3k2r/1pp1qppp/pbPp4/8/2P1nP2/2N4B/PP2N3/R1BQK2R b KQkq - 0 14",
+  "image": "",
+  "options": [
+   "Hh4+",
+   "bxc6",
+   "He6",
+   "Tf2+"
+  ],
+  "answer": 0,
+  "explanation": "1...Hh4+ 2.Mg3 Hxg3+ 3.Ve2 Hf2+ 4.Vd3 Mc5#. Đen chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "e7h4",
+  "source": "https://lichess.org/training/27rLm"
+ },
+ {
+  "id": "L1LZ5T",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "rnb2rk1/ppp2ppp/2q5/4p1BQ/2B5/2P5/PP3PPP/3R1RK1 w - - 3 16",
+  "image": "",
+  "options": [
+   "He2",
+   "Hxf7+",
+   "Te7",
+   "Hxh7+"
+  ],
+  "answer": 1,
+  "explanation": "1.Hxf7+ Xxf7 2.Xd8+ He8 3.Xxe8#. Trắng chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "h5f7",
+  "source": "https://lichess.org/training/1LZ5T"
+ },
+ {
+  "id": "L1F3Fl",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "8/8/1pQ2pp1/p4k2/2PP4/1q4Pp/5K1P/8 w - - 1 52",
+  "image": "",
+  "options": [
+   "Hb5+",
+   "Hd7+",
+   "He4+",
+   "Hd5+"
+  ],
+  "answer": 3,
+  "explanation": "1.Hd5+ Vg4 2.He4+ Vg5 3.Hf4+ Vh5 4.Hh4#. Trắng chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "c6d5",
+  "source": "https://lichess.org/training/1F3Fl"
+ },
+ {
+  "id": "L1QE65",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "6rk/p3Q2p/1pp2p2/3r4/8/5q2/2P2PRP/4R2K w - - 6 31",
+  "image": "",
+  "options": [
+   "Hxf6+",
+   "Hg7+",
+   "Hxa7",
+   "Hb7"
+  ],
+  "answer": 1,
+  "explanation": "1.Hg7+ Xxg7 2.Xe8+ Xg8 3.Xxg8#. Trắng chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "e7g7",
+  "source": "https://lichess.org/training/1QE65"
+ },
+ {
+  "id": "L1teDI",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "3kq3/1p4QR/4b1p1/3p1pN1/3n4/pP6/P4PP1/2K4R b - - 0 33",
+  "image": "",
+  "options": [
+   "Hc6+",
+   "Mxb3+",
+   "Me2+",
+   "Hf8"
+  ],
+  "answer": 0,
+  "explanation": "1...Hc6+ 2.Vd2 Hc2+ 3.Ve3 Hc3+ 4.Vf4 Me2#. Đen chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "e8c6",
+  "source": "https://lichess.org/training/1teDI"
+ },
+ {
+  "id": "L1ELAm",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "r1bq1r2/1p2pp2/3p2k1/8/p1PbP3/P1N1B3/1PKnB3/3R3R w - - 0 20",
+  "image": "",
+  "options": [
+   "Xdg1+",
+   "Txd4",
+   "Xh6+",
+   "Xhf1"
+  ],
+  "answer": 2,
+  "explanation": "1.Xh6+ Vg7 2.Xg1+ Tg4 3.Xxg4#. Trắng chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "h1h6",
+  "source": "https://lichess.org/training/1ELAm"
+ },
+ {
+  "id": "L0qfk3",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "7k/6p1/p1R1p2p/1p2P1rr/7q/P2Q1P1P/1P1N2P1/5RK1 b - - 0 29",
+  "image": "",
+  "options": [
+   "Xxg2+",
+   "Xf5",
+   "Xg4",
+   "Hf2+"
+  ],
+  "answer": 0,
+  "explanation": "1...Xxg2+ 2.Vxg2 Xg5+ 3.Vh2 Hg3+ 4.Vh1 Hxh3#. Đen chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "g5g2",
+  "source": "https://lichess.org/training/0qfk3"
+ },
+ {
+  "id": "L0BzgA",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "4R3/7p/6pk/2BBNp1n/p2P1b2/7P/Pr6/6K1 b - - 0 32",
+  "image": "",
+  "options": [
+   "Xxa2",
+   "Td2",
+   "Th2+",
+   "Te3+"
+  ],
+  "answer": 3,
+  "explanation": "1...Te3+ 2.Vf1 Mg3+ 3.Ve1 Xb1#. Đen chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "f4e3",
+  "source": "https://lichess.org/training/0BzgA"
+ },
+ {
+  "id": "L0K3Ll",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "2kr2r1/pb3p1p/1p2p3/1P6/2PN4/P3P3/4BPPP/BN3RK1 b - - 0 17",
+  "image": "",
+  "options": [
+   "Txg2",
+   "Xg6",
+   "Xxg2+",
+   "Xxd4"
+  ],
+  "answer": 2,
+  "explanation": "1...Xxg2+ 2.Vh1 Xg1+ 3.Vxg1 Xg8+ 4.Tg4 Xxg4#. Đen chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "g8g2",
+  "source": "https://lichess.org/training/0K3Ll"
+ },
+ {
+  "id": "L1QixC",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Đen đi. Nước nào dẫn tới chiếu hết trong 3 nước?",
+  "fen": "6r1/3Pk3/7p/1p1pP3/1P1r2q1/8/1Q5P/1BB2R1K b - - 0 32",
+  "image": "",
+  "options": [
+   "Hf3+",
+   "Hxd7",
+   "Hf4",
+   "Vd8"
+  ],
+  "answer": 0,
+  "explanation": "1...Hf3+ 2.Xxf3 Xd1+ 3.Xf1 Xxf1#. Đen chiếu hết sau 3 nước dù đối phương đỡ thế nào.",
+  "arrow": "g4f3",
+  "source": "https://lichess.org/training/1QixC"
+ },
+ {
+  "id": "L00LRq",
+  "level": "cao-cap",
+  "category": "Chiếu hết",
+  "question": "Trắng đi. Nước nào dẫn tới chiếu hết trong 4 nước?",
+  "fen": "1k6/1p1q2r1/P2p3p/1NpPpn1Q/5b2/2P5/1P2B1P1/R6K w - - 4 29",
+  "image": "",
+  "options": [
+   "He8+",
+   "a7+",
+   "Vg1",
+   "axb7"
+  ],
+  "answer": 1,
+  "explanation": "1.a7+ Va8 2.Mc7+ Hxc7 3.He8+ Hb8 4.axb8=H#. Trắng chiếu hết sau 4 nước dù đối phương đỡ thế nào.",
+  "arrow": "a6a7",
+  "source": "https://lichess.org/training/00LRq"
+ },
+ {
+  "id": "L0rGip",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/8/6R1/8/5p1P/4k3/r7/5K2 b - - 0 53",
+  "image": "",
+  "options": [
+   "Xa1+",
+   "Xb2",
+   "Xe2",
+   "Xf2+"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Xa1+ 2.Vg2 f3+ 3.Vh2 f2. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Xe. Đen giành ưu thế quyết định.",
+  "arrow": "a2a1",
+  "source": "https://lichess.org/training/0rGip"
+ },
+ {
+  "id": "L0m5mI",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/6k1/P2p1p1p/2bPp1pP/B3P1P1/1K6/8 w - - 1 47",
+  "image": "",
+  "options": [
+   "Vc2",
+   "Vc3",
+   "Vb1",
+   "Td6"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Vc3 f4 2.exf4 e3 3.Tc1 e2 4.Td2 Vf6 5.Vb4. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "b2c3",
+  "source": "https://lichess.org/training/0m5mI"
+ },
+ {
+  "id": "L2B2A6",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/4kp2/3N2p1/6Pp/3n1P1P/4K3/8/8 b - - 4 42",
+  "image": "",
+  "options": [
+   "Vxd6",
+   "Mc6",
+   "Mb3",
+   "Mc2+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Mc2+ 2.Ve4 Vxd6. Đây là tàn cuộc Mã. Đen giành ưu thế quyết định.",
+  "arrow": "d4c2",
+  "source": "https://lichess.org/training/2B2A6"
+ },
+ {
+  "id": "L0cFwM",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "7k/8/5p1p/6p1/5PP1/4qQKP/8/8 b - - 1 53",
+  "image": "",
+  "options": [
+   "Hc5",
+   "Hxf3+",
+   "Hg1+",
+   "Hc1"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Hg1+ 2.Hg2 gxf4+ 3.Vxf4 Hxg2. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Đây là tàn cuộc Hậu. Đen giành ưu thế quyết định.",
+  "arrow": "e3g1",
+  "source": "https://lichess.org/training/0cFwM"
+ },
+ {
+  "id": "L0JS3m",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/2k3pp/2p2p2/p1p1p3/P3PP2/2P3PP/6K1/8 w - - 1 29",
+  "image": "",
+  "options": [
+   "c4",
+   "fxe5",
+   "Vg1",
+   "f5"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.fxe5 fxe5 2.Vf3 h5 3.g4. Đây là tàn cuộc Tốt. Trắng giành ưu thế quyết định.",
+  "arrow": "f4e5",
+  "source": "https://lichess.org/training/0JS3m"
+ },
+ {
+  "id": "L17ktz",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/r5pp/8/P3R3/8/2kpK2P/6P1/8 b - - 3 42",
+  "image": "",
+  "options": [
+   "Xxa5",
+   "Xc7",
+   "Xf7",
+   "Xd7"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1...Xd7 2.Xc5+ Vb4 3.Xc1 d2 4.Xd1 Vc3. Tận dụng Tốt đã tiến sâu. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đây là tàn cuộc Xe. Đen giành ưu thế quyết định.",
+  "arrow": "a7d7",
+  "source": "https://lichess.org/training/17ktz"
+ },
+ {
+  "id": "L13KR3",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/5p2/8/3kPPP1/p1p4p/4K2b/1B6/8 w - - 0 44",
+  "image": "",
+  "options": [
+   "g6",
+   "f6",
+   "e6",
+   "Vf3"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1.e6 fxe6 2.f6. Đây là tàn cuộc Tượng. Trắng giành ưu thế quyết định.",
+  "arrow": "e5e6",
+  "source": "https://lichess.org/training/13KR3"
+ },
+ {
+  "id": "L1y8iP",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/p1p5/8/PPP5/3k4/8/3n4/6K1 w - - 0 52",
+  "image": "",
+  "options": [
+   "c6",
+   "b6",
+   "Vh2",
+   "Vf2"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.b6 cxb6 2.cxb6 axb6 3.a6 b5 4.a7. Tận dụng Tốt đã tiến sâu. Đây là tàn cuộc Mã. Trắng giành ưu thế rõ rệt.",
+  "arrow": "b5b6",
+  "source": "https://lichess.org/training/1y8iP"
+ },
+ {
+  "id": "L1Y3R7",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "1K6/p3qk2/2p5/4Q3/3P2P1/8/8/8 w - - 0 65",
+  "image": "",
+  "options": [
+   "Hg7+",
+   "Hf5+",
+   "Hb5",
+   "Hxe7+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Hxe7+ Vxe7 2.Vxa7. Đây là tàn cuộc Hậu. Trắng giành ưu thế quyết định.",
+  "arrow": "e5e7",
+  "source": "https://lichess.org/training/1Y3R7"
+ },
+ {
+  "id": "L1rltM",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/5pk1/1p2p1p1/p1p1PP2/P1P1K1P1/8/1P6/8 b - - 0 40",
+  "image": "",
+  "options": [
+   "g5",
+   "Vh6",
+   "gxf5+",
+   "exf5+"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...gxf5+ 2.gxf5 Vh6 3.Vf4 Vh5 4.f6 Vh4. Đây là tàn cuộc Tốt. Đen giành ưu thế rõ rệt.",
+  "arrow": "g6f5",
+  "source": "https://lichess.org/training/1rltM"
+ },
+ {
+  "id": "L2Docy",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/8/p2k4/3P2p1/P7/1P6/3R1r2/2K5 b - - 3 51",
+  "image": "",
+  "options": [
+   "Xf4",
+   "Xxd2",
+   "Xf5",
+   "Xf1+"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1...Xxd2 2.Vxd2 a5 3.b4 axb4 4.a5 Vxd5 5.a6 Vc6. Đây là tàn cuộc Xe. Đen giành ưu thế quyết định.",
+  "arrow": "f2d2",
+  "source": "https://lichess.org/training/2Docy"
+ },
+ {
+  "id": "L1pRah",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/8/3b4/3p1kp1/1p1P4/1P2BP2/5K2/8 b - - 1 46",
+  "image": "",
+  "options": [
+   "Tf4",
+   "Tg3+",
+   "Tb8",
+   "Tc7"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Tf4 2.Ve2 Txe3 3.Vxe3 g4. Đây là tàn cuộc Tượng. Đen giành ưu thế quyết định.",
+  "arrow": "d6f4",
+  "source": "https://lichess.org/training/1pRah"
+ },
+ {
+  "id": "L1oXd7",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/6pk/p5pp/1p5P/1P1Q4/q3PKP1/6P1/8 w - - 0 36",
+  "image": "",
+  "options": [
+   "Hb2",
+   "Hxg7+",
+   "hxg6+",
+   "He4"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.He4 Hb3 2.hxg6+. Lợi dụng đòn ghim: quân bị ghim không thể rời vị trí. Đây là tàn cuộc Hậu. Trắng giành ưu thế quyết định.",
+  "arrow": "d4e4",
+  "source": "https://lichess.org/training/1oXd7"
+ },
+ {
+  "id": "L0wfnv",
+  "level": "cao-cap",
+  "category": "Tàn cuộc",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/5p2/1k2p3/3pPp1p/2PK1P1P/6P1/8/8 b - - 0 44",
+  "image": "",
+  "options": [
+   "Vc7",
+   "Va6",
+   "Vc6",
+   "dxc4"
+  ],
+  "answer": 2,
+  "explanation": "Biến chính: 1...Vc6 2.c5 Vb5. Zugzwang: đối phương buộc phải đi một nước làm xấu thế cờ của mình. Đây là tàn cuộc Tốt. Đen giành ưu thế quyết định.",
+  "arrow": "b6c6",
+  "source": "https://lichess.org/training/0wfnv"
+ },
+ {
+  "id": "L0tyLZ",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/8/8/7p/3k4/3pNpB1/8/4K3 b - - 0 55",
+  "image": "",
+  "options": [
+   "Vxe3",
+   "Ve4",
+   "f2+",
+   "d2+"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Vxe3 2.Tf2+ Vf4 3.Vd2 Vg4 4.Vc3 h4 5.Vxd3 h3. Ăn quân không được bảo vệ đầy đủ. Đen giành ưu thế quyết định.",
+  "arrow": "d4e3",
+  "source": "https://lichess.org/training/0tyLZ"
+ },
+ {
+  "id": "L0QVEM",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/1pk5/p1p1K3/P1P5/1P6/8/8 w - - 5 45",
+  "image": "",
+  "options": [
+   "Vf6",
+   "Ve6",
+   "Vf4",
+   "Ve4"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.Ve6 Vc7 2.Ve7. Zugzwang: đối phương buộc phải đi một nước làm xấu thế cờ của mình. Trắng giành ưu thế quyết định.",
+  "arrow": "e5e6",
+  "source": "https://lichess.org/training/0QVEM"
+ },
+ {
+  "id": "L0fbjn",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/8/5ppp/2K1p3/k4PPP/8/8 w - - 0 52",
+  "image": "",
+  "options": [
+   "h4",
+   "fxe4",
+   "f4",
+   "Vc3"
+  ],
+  "answer": 1,
+  "explanation": "Biến chính: 1.fxe4 f4 2.gxf4 g4 3.hxg4 h4 4.f5 h3 5.f6 h2 6.f7. Tận dụng Tốt đã tiến sâu. Trắng giành ưu thế quyết định.",
+  "arrow": "f3e4",
+  "source": "https://lichess.org/training/0fbjn"
+ },
+ {
+  "id": "L0KReq",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "8/6p1/5p1p/8/4kPK1/6P1/7P/8 b - - 0 55",
+  "image": "",
+  "options": [
+   "g6",
+   "f5+",
+   "Ve3",
+   "g5"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...g6 2.f5 h5+ 3.Vh4 Vxf5. Đánh lạc hướng: kéo quân phòng thủ khỏi nhiệm vụ. Nước đi lặng: không chiếu, không ăn quân nhưng tạo đe dọa không thể chống đỡ. Đen giành ưu thế quyết định.",
+  "arrow": "g7g6",
+  "source": "https://lichess.org/training/0KReq"
+ },
+ {
+  "id": "L2LxCJ",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Đen đi. Nước nào mạnh nhất?",
+  "fen": "2r3k1/1pr3pp/1q1bp3/n4p1N/2PP1P2/pP1B3P/P5Q1/1K1R2R1 b - - 0 26",
+  "image": "",
+  "options": [
+   "Mxb3",
+   "Mxc4",
+   "Hb4",
+   "Txf4"
+  ],
+  "answer": 0,
+  "explanation": "Biến chính: 1...Mxb3 2.axb3 Hxb3+ 3.Va1 Tb4. Đen giành ưu thế quyết định.",
+  "arrow": "a5b3",
+  "source": "https://lichess.org/training/2LxCJ"
+ },
+ {
+  "id": "L11ACC",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Trắng đi. Nước nào mạnh nhất?",
+  "fen": "8/8/b7/1k1p4/3Pp1Bp/1K2P2P/8/8 w - - 8 55",
+  "image": "",
+  "options": [
+   "Td7+",
+   "Va3",
+   "Th5",
+   "Te2+"
+  ],
+  "answer": 3,
+  "explanation": "Biến chính: 1.Te2+ Vb6 2.Txa6 Vxa6 3.Va4 Vb6 4.Vb4. Zugzwang: đối phương buộc phải đi một nước làm xấu thế cờ của mình. Trắng giành ưu thế quyết định.",
+  "arrow": "g4e2",
+  "source": "https://lichess.org/training/11ACC"
+ },
+ {
+  "id": "DG-kp-1",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "7k/8/5K2/6P1/8/8/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 0,
+  "explanation": "Vua Trắng đã chiếm được các ô then chốt nên quyền đi trước không quan trọng. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-kp-2",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "8/8/3k4/8/4PK2/8/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 1,
+  "explanation": "Trắng đi trước thì kịp chiếm vị trí tốt; Đen đi trước thì kịp giành đối Vua hoặc chặn Tốt. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-kp-3",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "8/7k/8/8/6K1/6P1/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 1,
+  "explanation": "Trắng đi trước thì kịp chiếm vị trí tốt; Đen đi trước thì kịp giành đối Vua hoặc chặn Tốt. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-kp-4",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "8/2k5/8/8/8/1KP5/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 3,
+  "explanation": "Vua Đen đã kiểm soát được đường tiến của Tốt. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-kp-5",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "8/5k2/8/5K2/6P1/8/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 2,
+  "explanation": "Hai Vua ở thế zugzwang lẫn nhau: bên phải đi trước mất thế đối Vua. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ },
+ {
+  "id": "DG-kp-6",
+  "level": "cao-cap",
+  "category": "Đánh giá thế cờ",
+  "question": "Tàn cuộc Vua và Tốt chống Vua. Đánh giá nào đúng nếu hai bên chơi chính xác?",
+  "fen": "8/1k6/8/1K6/1P6/8/8/8 w - - 0 1",
+  "image": "",
+  "options": [
+   "Trắng thắng dù ai đi trước",
+   "Trắng chỉ thắng khi Trắng đi trước",
+   "Trắng chỉ thắng khi Đen đi trước",
+   "Hòa dù ai đi trước"
+  ],
+  "answer": 2,
+  "explanation": "Hai Vua ở thế zugzwang lẫn nhau: bên phải đi trước mất thế đối Vua. (Đã đối chiếu tablebase.)",
+  "arrow": "",
+  "source": ""
+ }
+]

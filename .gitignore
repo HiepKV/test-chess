@@ -1,0 +1,7 @@
+node_modules/
+# Dữ liệu riêng của từng máy: câu hỏi đã sửa, bài thi, kết quả học viên
+data/
+# cloudflared tự tải về
+bin/
+*.log
+.DS_Store

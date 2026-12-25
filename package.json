@@ -1,0 +1,13 @@
+{
+  "name": "test-chess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tạo bài kiểm tra cờ vua và gửi link cho học viên qua Cloudflare Tunnel",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test"
+  }
+}

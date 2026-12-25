@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản lý bài kiểm tra cờ vua</title>
+<link rel="icon" href="/shared/pieces/wK.svg">
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared/style.css">
+</head>
+<body class="wide">
+<header><div class="wrap"><h1>Quản lý bài kiểm tra cờ vua</h1><div class="row"><span id="tun" role="status"></span><button class="small" id="tunBtn"></button></div></div></header>
+<main class="wrap">
+<nav role="tablist"><button role="tab" data-tab="exams">Bài kiểm tra</button><button role="tab" data-tab="results">Kết quả</button><button role="tab" data-tab="bank">Ngân hàng câu hỏi</button></nav>
+
+<section id="exams" class="split">
+  <form id="fExam" class="panel">
+    <h2>Tạo bài mới</h2>
+    <label for="exTitle">Tên bài</label><input id="exTitle" maxlength="120" placeholder="Để trống sẽ tự đặt tên">
+    <label for="exLevel">Mức độ</label><select id="exLevel"></select>
+    <label id="catLbl">Thể loại</label><div id="exCats" role="group" aria-labelledby="catLbl"></div>
+    <div class="pair"><div><label for="exCount">Số câu</label><input id="exCount" type="number" min="1" max="100" value="20" required></div>
+    <div><label for="exMin">Thời gian (phút)</label><input id="exMin" type="number" min="1" max="300" value="45" required></div></div>
+    <label class="check" style="margin-top:16px"><input type="checkbox" id="exSame"> Mọi học viên làm cùng một bộ câu hỏi</label>
+    <label class="check"><input type="checkbox" id="exShow" checked> Cho xem lời giải sau khi nộp</label>
+    <button class="primary" type="submit" style="margin-top:12px;width:100%">Tạo link cho học viên</button>
+  </form>
+  <div><h2>Link đã tạo</h2><p class="note" id="tunNote" style="margin-top:6px"></p><div id="examList"></div></div>
+</section>
+
+<section id="results" hidden>
+  <div class="row" style="margin-bottom:16px"><select id="rsExam" aria-label="Lọc theo bài" style="width:auto;max-width:100%"></select><a class="btn" id="rsDown" href="/api/results.xlsx">Tải Excel</a><span class="note" id="rsCount"></span></div>
+  <div class="scroll"><table><thead id="rsHead"></thead><tbody id="rsBody"></tbody></table></div>
+</section>
+
+<section id="bank" hidden>
+  <div class="row"><button class="primary" id="qNew">Thêm câu hỏi</button><button id="qImport">Import từ file</button><input type="file" id="qFile" accept=".xlsx,.csv" hidden><a class="btn" href="/api/template.xlsx">Tải file mẫu</a><a class="btn" href="/api/questions.xlsx">Xuất Excel</a><button id="qSeed">Nạp bộ câu mẫu</button></div>
+  <div class="row" style="margin:16px 0"><select id="qfLevel" aria-label="Lọc mức độ" style="width:auto"></select><select id="qfCat" aria-label="Lọc thể loại" style="width:auto"></select><input id="qfText" type="search" placeholder="Tìm trong câu hỏi" aria-label="Tìm trong câu hỏi" style="width:220px"><span class="note" id="qCount"></span></div>
+  <div class="review" id="qList"></div>
+  <p style="text-align:center;margin-top:16px"><button id="qMore">Xem thêm</button></p>
+</section>
+</main>
+
+<dialog id="dlg"><div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 id="dlgTitle"></h2><button class="small" id="dlgClose">Đóng</button></div><div id="dlgBody"></div></dialog>
+<dialog id="qDlg"><form id="fQ">
+  <div class="row" style="justify-content:space-between"><h2 id="qDlgTitle"></h2><button type="button" class="small" id="qCancel">Đóng</button></div>
+  <div class="split">
+    <div><div id="qPrev" style="margin-top:16px"></div>
+      <label for="qFen">FEN thế cờ</label><input id="qFen" maxlength="120" placeholder="Dán từ lichess.org/editor">
+      <label for="qImg">Ảnh (dùng thay bàn cờ)</label><div class="row" style="flex-wrap:nowrap"><input id="qImg" placeholder="https://..."><button type="button" class="small" id="qUp">Tải lên</button></div><input type="file" id="qUpFile" accept="image/png,image/jpeg,image/webp,image/gif" hidden></div>
+    <div><div class="pair"><div><label for="qLevel">Mức độ</label><select id="qLevel"></select></div><div><label for="qCat">Thể loại</label><input id="qCat" list="cats" required maxlength="40"><datalist id="cats"></datalist></div></div>
+      <label for="qText">Câu hỏi</label><textarea id="qText" rows="2" required maxlength="500"></textarea>
+      <label id="optLbl">Đáp án (chọn ô tròn ở đáp án đúng)</label><div id="qOpts" role="group" aria-labelledby="optLbl"></div>
+      <label for="qExp">Giải thích</label><textarea id="qExp" rows="3" maxlength="1500"></textarea>
+      <label for="qArrow">Mũi tên nước đúng (không bắt buộc)</label><input id="qArrow" placeholder="Ví dụ d1d8" pattern="[a-h][1-8][a-h][1-8][qrbn]?"></div>
+  </div>
+  <p class="err" id="qErr" role="alert" style="margin-top:12px"></p><button class="primary">Lưu câu hỏi</button>
+</form></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="/admin.js"></script>
+</body>
+</html>
