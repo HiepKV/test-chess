@@ -48,7 +48,7 @@
     <div><div id="qPrev" style="margin-top:16px"></div>
       <label for="qFen">FEN thế cờ</label><input id="qFen" maxlength="120" placeholder="Dán từ lichess.org/editor">
       <label for="qImg">Ảnh (dùng thay bàn cờ)</label><div class="row" style="flex-wrap:nowrap"><input id="qImg" placeholder="https://..."><button type="button" class="small" id="qUp">Tải lên</button></div><input type="file" id="qUpFile" accept="image/png,image/jpeg,image/webp,image/gif" hidden></div>
-    <div><div class="pair"><div><label for="qLevel">Mức độ</label><select id="qLevel"></select></div><div><label for="qCat">Thể loại</label><input id="qCat" list="cats" required maxlength="40"><datalist id="cats"></datalist></div></div>
+    <div><div class="pair"><div><label for="qLevel">Mức độ</label><select id="qLevel"></select></div><div><label for="qCat">Thể loại</label><select id="qCat"></select><input id="qCatNew" maxlength="40" placeholder="Tên thể loại mới" aria-label="Tên thể loại mới" style="margin-top:8px" hidden></div></div>
       <label for="qText">Câu hỏi</label><textarea id="qText" rows="2" required maxlength="500"></textarea>
       <label id="optLbl">Đáp án (chọn ô tròn ở đáp án đúng)</label><div id="qOpts" role="group" aria-labelledby="optLbl"></div>
       <label for="qExp">Giải thích</label><textarea id="qExp" rows="3" maxlength="1500"></textarea>

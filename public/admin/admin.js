@@ -178,6 +178,8 @@ function edit(q) {
   $('qErr').textContent = '';
   $('qLevel').value = q?.level ?? 'so-cap';
   $('qCat').value = q?.category ?? S.categories[0];
+  $('qCatNew').value = '';
+  toggleNewCat();
   $('qText').value = q?.question ?? '';
   $('qFen').value = q?.fen ?? '';
   $('qImg').value = q?.image ?? '';
@@ -187,6 +189,12 @@ function edit(q) {
   preview();
   $('qDlg').showModal();
 }
+function toggleNewCat() {
+  const other = !$('qCat').value;
+  $('qCatNew').hidden = !other;
+  $('qCatNew').required = other;
+}
+$('qCat').addEventListener('change', () => { toggleNewCat(); if (!$('qCatNew').hidden) $('qCatNew').focus(); });
 function preview() {
   try {
     $('qPrev').innerHTML = figure({ fen: $('qFen').value.trim(), image: $('qImg').value.trim() });
@@ -210,7 +218,7 @@ $('fQ').addEventListener('submit', async (e) => {
   e.preventDefault();
   try {
     await post('/api/questions', {
-      id: editing?.id, source: editing?.source, level: $('qLevel').value, category: $('qCat').value, question: $('qText').value, fen: $('qFen').value,
+      id: editing?.id, source: editing?.source, level: $('qLevel').value, category: $('qCat').value || $('qCatNew').value, question: $('qText').value, fen: $('qFen').value,
       image: $('qImg').value, explanation: $('qExp').value, arrow: $('qArrow').value.trim(),
       options: [...document.querySelectorAll('.qo')].map((i) => i.value), answer: +document.querySelector('[name=ans]:checked').value,
     });
@@ -241,7 +249,7 @@ function fillSelects() {
   $('qLevel').innerHTML = levels;
   $('qfLevel').innerHTML = `<option value="">Mọi mức độ</option>${levels}`;
   $('qfCat').innerHTML = `<option value="">Mọi thể loại</option>${cats}`;
-  $('cats').innerHTML = cats;
+  $('qCat').innerHTML = `${cats}<option value="">Thể loại khác...</option>`;
   $('exCats').innerHTML = S.categories.map((c) => `<label class="check"><input type="checkbox" value="${esc(c)}" checked> ${esc(c)}</label>`).join('');
   $('exLevel').value = keep.exLevel || 'so-cap';
   $('qfLevel').value = keep.qfLevel;
